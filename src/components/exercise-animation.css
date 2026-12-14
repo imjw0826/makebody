@@ -1,9 +1,56 @@
-.anatomy-player { margin: 0; position: relative; width: 100%; height: 100%; min-height: 220px; background: #fff; overflow: hidden; border-radius: 12px; display: flex; align-items: center; justify-content: center; }
-.anatomy-player canvas, .anatomy-player .anatomy-poster { width: 100%; height: calc(100% - 28px); object-fit: contain; display: block; }
-.anatomy-player .anatomy-poster { position: absolute; inset: 0; }
-.anatomy-player .anatomy-timeline { position: absolute; bottom: 2px; left: 16px; right: 16px; display: flex; gap: 12px; align-items: center; height: 24px; }
-.anatomy-timeline input { width: 100%; height: 3px; accent-color: #a4cb37; cursor: pointer; }
-.anatomy-timeline span { width: 30px; text-align: right; font-size: 10px; color: #969ba1; font-variant-numeric: tabular-nums; }
-.anatomy-player.exercise-animation--compact { min-height: 170px; }
-.anatomy-player.exercise-animation--compact canvas { height: 100%; }
-.anatomy-player p { position: absolute; bottom: 28px; font-size: 12px; background: #fff; }
+.anatomy-player {
+  margin: 0;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 220px;
+  background: var(--surface);
+  border-radius: 16px;
+  overflow: hidden;
+}
+.anatomy-player canvas,
+.anatomy-player .anatomy-poster {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: calc(100% - 30px);
+  object-fit: contain;
+}
+.anatomy-timeline {
+  position: absolute;
+  bottom: 4px;
+  left: 18px;
+  right: 18px;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  height: 30px;
+}
+.anatomy-timeline input {
+  width: 100%;
+  margin: 0;
+  accent-color: var(--ink);
+  cursor: pointer;
+  height: 24px;
+}
+.anatomy-timeline span {
+  white-space: nowrap;
+  font-size: 12px;
+  color: var(--muted);
+}
+.anatomy-player.exercise-animation--compact {
+  min-height: 200px;
+}
+.exercise-animation--compact :is(canvas, .anatomy-poster) {
+  height: 100%;
+}
+.anatomy-player p {
+  position: absolute;
+  bottom: 32px;
+  padding: 6px;
+  font-size: 12px;
+  background: var(--card);
+}
+.anatomy-player a {
+  text-decoration: underline;
+}

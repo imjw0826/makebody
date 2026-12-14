@@ -1,3 +1,5 @@
+> 이전 버전의 작업 기록입니다. 현재 그림과 재생 방식은 [미디어 문서](docs/IMAGE_RESOLUTION.md)를 참고하세요.
+
 > 보관 문서: 초기 SVG 도식 구현 기록입니다. 현재 화면은 실제 시범 사진과 AI 생성 정지 이미지로 교체되었습니다. 자세한 출처는 public/exercises/SOURCES.md를 확인하세요.
 
 # Exercise animation: gray anatomy and red muscle regions

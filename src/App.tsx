@@ -1,5 +1,13 @@
-import { useMemo, useState } from "react";
-import { SlidersHorizontal } from "lucide-react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import {
+  ChartNoAxesColumn,
+  Dumbbell,
+  History,
+  ListChecks,
+  Moon,
+  Sun,
+  X,
+} from "lucide-react";
 import { exercises as baseExercises, muscles } from "./data/exercises";
 import { extraExercises } from "./data/exercises.extra";
 import ExerciseAnimation from "./components/ExerciseAnimation";
@@ -16,6 +24,12 @@ import type { WorkoutRecord } from "./components/WorkoutForm";
 import { useStoredState } from "./hooks/useStoredState";
 const exercises = [...baseExercises, ...extraExercises];
 type View = "library" | "routines" | "insights" | "history";
+const sections = [
+  ["library", "라이브러리", Dumbbell],
+  ["routines", "루틴", ListChecks],
+  ["insights", "통계", ChartNoAxesColumn],
+  ["history", "운동 기록", History],
+] as const;
 const validFavorites = (value: unknown): value is string[] =>
   Array.isArray(value) && value.every((id) => typeof id === "string");
 export default function App() {
@@ -26,10 +40,22 @@ export default function App() {
   const [available, setAvailable] = useState<EquipmentId[]>([]);
   const [onlyAvailable, setOnlyAvailable] = useState(false);
   const [onlyFavorites, setOnlyFavorites] = useState(false);
-  const [selectedId, setSelectedId] = useState(
-    "cable-triceps-pressdown",
+  const [selectedId, setSelectedId] = useState<string>();
+  const dialog = useRef<HTMLDialogElement>(null);
+  const [dark, setDark] = useStoredState(
+    "form:dark:v1",
+    window.matchMedia("(prefers-color-scheme: dark)").matches,
+    (value): value is boolean => typeof value === "boolean",
   );
-  const [filtersOpen, setFiltersOpen] = useState(false);
+  useEffect(() => {
+    document.documentElement.dataset.theme = dark ? "dark" : "light";
+  }, [dark]);
+  useEffect(() => {
+    if (selectedId) dialog.current?.showModal();
+  }, [selectedId]);
+  const showExercise = (id: string) => {
+    setSelectedId(id);
+  };
   const [favorites, setFavorites, favoriteError] = useStoredState(
     "form:favorites:v1",
     [],
@@ -54,7 +80,7 @@ export default function App() {
         .toLocaleLowerCase()
         .includes(query.trim().toLocaleLowerCase()),
   );
-  const selected = filtered.find((e) => e.id === selectedId) ?? filtered[0];
+  const selected = exercises.find((e) => e.id === selectedId);
   const toggleFavorite = (id: string) =>
     setFavorites((previous) =>
       previous.includes(id)
@@ -121,35 +147,43 @@ export default function App() {
         본문으로 건너뛰기
       </a>
       <header className="app-header">
-        <nav aria-label="주 메뉴">
+        <div className="header-inner">
           <button
-            className={view === "library" ? "active" : ""}
+            className="brand"
+            aria-label="FORM 홈"
             onClick={() => setView("library")}
           >
-            운동 라이브러리
+            <svg aria-hidden="true" viewBox="0 0 32 32" width="30" height="30">
+              <path
+                fill="currentColor"
+                d="M9 4h22l-3 6H6zm-4 9h20l-3 6H2zm-3 9h10l-3 6H0z"
+              />
+            </svg>
+            FORM
           </button>
+          <nav aria-label="주 메뉴">
+            {sections.map(([id, label, Icon]) => (
+              <button
+                key={id}
+                aria-current={view === id ? "page" : undefined}
+                onClick={() => setView(id)}
+              >
+                <Icon size={17} />
+                {label}
+                {id === "history" && records.length > 0 && (
+                  <span className="nav-count">{records.length}</span>
+                )}
+              </button>
+            ))}
+          </nav>
           <button
-            className={view === "routines" ? "active" : ""}
-            onClick={() => setView("routines")}
+            className="icon-button theme-toggle"
+            aria-label={dark ? "라이트 모드" : "다크 모드"}
+            onClick={() => setDark(!dark)}
           >
-            루틴
+            {dark ? <Sun size={18} /> : <Moon size={18} />}
           </button>
-          <button
-            className={view === "insights" ? "active" : ""}
-            onClick={() => setView("insights")}
-          >
-            통계
-          </button>
-          <button
-            className={view === "history" ? "active" : ""}
-            onClick={() => setView("history")}
-          >
-            운동 기록
-            {records.length ? (
-              <span className="nav-count">{records.length}</span>
-            ) : null}
-          </button>
-        </nav>
+        </div>
       </header>
       <main id="main-content">
         {favoriteError || recordError ? (
@@ -159,21 +193,8 @@ export default function App() {
         ) : null}
         {view === "library" ? (
           <>
-            <button
-              className="button mobile-filter-button"
-              aria-expanded={filtersOpen}
-              aria-controls="filters"
-              onClick={() => setFiltersOpen(!filtersOpen)}
-            >
-              <SlidersHorizontal size={16} />
-              운동 부위 · 기구 필터
-              <span>{filtersOpen ? "접기" : "펼치기"}</span>
-            </button>
-            <div className={`workspace ${listView === "grid" ? "workspace--grid" : ""}`}>
-              <div
-                id="filters"
-                className={`filter-wrapper ${filtersOpen ? "open" : ""}`}
-              >
+            <ExerciseList
+              filters={
                 <FilterPanel
                   muscle={muscle}
                   onMuscle={setMuscle}
@@ -190,67 +211,58 @@ export default function App() {
                   onOnlyAvailable={setOnlyAvailable}
                   reset={reset}
                 />
-              </div>
-              <ExerciseList
-                view={listView}
-                onView={setListView}
-                items={filtered}
-                query={query}
-                onQuery={setQuery}
-                selectedId={selected?.id}
-                onSelect={(id) => {
-                  setSelectedId(id);
-                  if (window.innerWidth < 760 || listView === "grid")
-                    document
-                      .getElementById("exercise-detail-anchor")
-                      ?.scrollIntoView({
-                        behavior: window.matchMedia(
-                          "(prefers-reduced-motion: reduce)",
-                        ).matches
-                          ? "instant"
-                          : "smooth",
-                      });
+              }
+              view={listView}
+              onView={setListView}
+              items={filtered}
+              query={query}
+              onQuery={setQuery}
+              onSelect={showExercise}
+              favorites={favorites}
+              onFavorite={toggleFavorite}
+              onlyFavorites={onlyFavorites}
+              onOnlyFavorites={() => setOnlyFavorites(!onlyFavorites)}
+              reset={reset}
+            />
+            {selected && (
+              <dialog
+                className="detail-dialog"
+                ref={dialog}
+                aria-label={selected.name}
+                onClose={() => setSelectedId(undefined)}
+                onClick={(e) => {
+                  if (e.target === e.currentTarget) dialog.current?.close();
                 }}
-                favorites={favorites}
-                onFavorite={toggleFavorite}
-                onlyFavorites={onlyFavorites}
-                onOnlyFavorites={() => setOnlyFavorites(!onlyFavorites)}
-                reset={reset}
-              />
-              <div id="exercise-detail-anchor">
-                {selected ? (
-                  <ExerciseDetail
-                    exercise={selected}
-                    favorite={favorites.includes(selected.id)}
-                    onFavorite={() => toggleFavorite(selected.id)}
-                    onSave={(record) =>
-                      setRecords((previous) => [record, ...previous])
-                    }
-                    records={records.filter(
-                      (record) => record.exerciseId === selected.id,
-                    )}
-                    onDelete={deleteRecord}
-                  />
-                ) : (
-                  <section className="panel detail-empty empty-state">
-                    <SlidersHorizontal size={32} />
-                    <h2>다음 움직임을 찾아볼까요?</h2>
-                    <p>필터를 초기화하면 모든 운동을 볼 수 있어요.</p>
-                    <button className="button primary" onClick={reset}>
-                      모든 운동 보기
-                    </button>
-                  </section>
-                )}
-              </div>
-            </div>
+              >
+                <button
+                  className="icon-button close-detail"
+                  aria-label="상세 닫기"
+                  onClick={() => dialog.current?.close()}
+                >
+                  <X size={20} />
+                </button>
+                <ExerciseDetail
+                  exercise={selected}
+                  favorite={favorites.includes(selected.id)}
+                  onFavorite={() => toggleFavorite(selected.id)}
+                  onSave={(record) =>
+                    setRecords((previous) => [record, ...previous])
+                  }
+                  records={records.filter(
+                    (record) => record.exerciseId === selected.id,
+                  )}
+                  onDelete={deleteRecord}
+                />
+              </dialog>
+            )}
           </>
         ) : view === "routines" ? (
           <RoutineBuilder
             exercises={exercises}
             onSelectExercise={(id) => {
               reset();
-              setSelectedId(id);
               setView("library");
+              showExercise(id);
             }}
             renderAnimation={(exercise) => (
               <ExerciseAnimation exercise={exercise} playing compact />
@@ -271,7 +283,6 @@ export default function App() {
             onLibrary={() => setView("library")}
           />
         )}
-
       </main>
     </>
   );

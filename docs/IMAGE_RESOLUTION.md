@@ -1,21 +1,33 @@
-# Two-pose playback and larger images
+# FORM exercise artwork
 
-As of 2026-11-17, all 119 exercises use exactly two held poses, alternating every 900ms with no blending or intermediate frames. GIF downloads, canvas atlases and posters use the same artwork. `scripts/build-two-pose-media.py` reads the pinned 720px Git snapshot `083357f` and records selected frame indices in `twoPoseSource`. The usual source poses are frames 0 and the midpoint. Four-pose, 24-frame sources use frames 0 and 6, because their midpoint can repeat the starting pose. Rebuilds always read the pinned inputs, never a previous two-pose export.
+The active media set is generated from the two TypeScript exercise arrays. The full [review sheet](../design/review/contact.jpg) pairs both poses in catalogue order. The first pose also serves as the thumbnail. The player uses transparent WebP, and the GIF is composited onto white for downloading.
 
-The app and artwork are restored from `bdef819`, two published revisions before the rejected 3D replacement. The 48-frame authored-pose revision and the 3D rig revision are removed from the active project. The current recreation experiment was stopped and is not included.
+## Rebuild
 
-All 119 exercise GIFs, playback atlases and posters are 720 × 720 per frame, up from 360 × 360. The original upscale used FFmpeg Lanczos scaling and mild sharpening. The two-pose export preserves those pixels exactly, selects two existing poses and changes only the frame sequence and hold duration. Original source resolution limits remain; this does not invent additional anatomical detail.
-
-The exact GIFs from the pinned release are the inputs. Each manifest entry records its source commit, original GIF checksum and output revision. Canvas, poster and download URLs include the revision to replace cached rejected images.
+Run from the repository root with Node 24, a C++17 compiler and Python 3.15. Rendering runs offline after the dependencies have been installed. There is no additional build step on Pages.
 
 ```sh
-# Requires Python with Pillow/NumPy. The older upscale-media.py and
-# build-anatomy.py are historical pipelines; they restore multi-frame playback.
-python scripts/build-two-pose-media.py
+python3 -m venv /tmp/form-studio
+. /tmp/form-studio/bin/activate
+python -m pip install numpy==2.5.5 Pillow==13.0.0
+export FORM_RASTER=/tmp/form-studio/raster.so
+c++ -O3 -std=c++17 -shared -fPIC scripts/figure/raster.cpp -o "$FORM_RASTER"
+python scripts/figure/render.py
 npm run check:media
 python scripts/verify-animation.py
 python scripts/verify-resolution.py
+node --experimental-strip-types src/features/insights/stats.selfcheck.ts
 npm run build
 ```
 
-The validators check exactly two GIF frames, 900ms holds and loop metadata; exact GIF/atlas/poster pixels; output revision hashes; and agreement with the selected source frames from `bdef819` after reducing the larger output to the original size. The library retains its 119 exercises, grid/list browsing, filters, routine and workout record views.
+During authoring, pass one or more IDs and a separate preview path, e.g. `python scripts/figure/render.py front-plank wall-sit --sheet /tmp/holds.jpg`. This rewrites only their assets and manifest entries. Run `python scripts/figure/render.py --sheet-only` to refresh the full review sheet afterwards.
+
+## Model and playback
+
+- `poses.py` supplies the endpoints and camera for each movement. Static holds include small breathing changes. Alternating movements use opposite sides or a representative repetition.
+- `athlete.py` builds the body from joint positions and muscle regions, using the exercise's primary and secondary muscle lists. `studio.py` builds the equipment and meshes.
+- `raster.cpp` draws each pose into a 1440px depth buffer before the final 720px downsample. A common bounding box keeps the camera fixed through each pair.
+- `render.py` produces the two-frame GIF, lossless WebP atlas, poster and manifest. In the animation check, each decoded WebP tile is composited onto white and quantized with the same adaptive GIF palette before pixel comparison. Fully transparent pixels may have arbitrary hidden RGB values.
+- The two 900ms holds and 720px output preserve the November 2026 playback convention. The earlier restoration, image sheets, upscaling scripts and smoothing notes are historical. Running the older media builders would overwrite the current artwork.
+
+The drawings simplify anatomy, machine geometry and hand rotation. Follow the written form cues for details that cannot be seen from the chosen camera angle.
