@@ -86,7 +86,7 @@ let frameTotal = 0;
 for (const id of ids) {
   const entry = media[id];
   if (!entry || entry.kind !== 'illustrated-gif' || entry.playbackMode !== 'two-pose' || entry.frameCount !== 2 || entry.columns !== 2) throw new Error(`Expected two-pose animation: ${id}`);
-  if (entry.width !== 720 || entry.height !== 720 || entry.artwork !== 'form-studio-v1') throw new Error(`Expected new 720px FORM illustration: ${id}`);
+  if (entry.width !== 720 || entry.height !== 720 || entry.artwork !== 'imagegen-atlas-v1') throw new Error(`Expected new 720px FORM illustration: ${id}`);
   if (entry.durations.length !== entry.frameCount || entry.durations.some(ms => !Number.isFinite(ms) || ms < 30 || ms % 10)) throw new Error(`Invalid timing: ${id}`);
   if (entry.durations.some(ms => ms !== 900)) throw new Error(`Expected 900ms pose holds: ${id}`);
   for (const key of ['gif', 'atlas', 'poster']) {
