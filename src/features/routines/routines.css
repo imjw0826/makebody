@@ -2,16 +2,16 @@
    색은 앱의 브랜드 토큰(--accent, --ink …)을 쓰고, 토큰이 없으면 같은 값의 기본색으로 대체합니다. */
 
 .rt-root {
-  --rt-accent: var(--accent, #c5ee57);
-  --rt-ink: var(--ink, #181b20);
-  --rt-muted: var(--muted, #737981);
-  --rt-border: var(--border, #e7e9ec);
-  --rt-surface: var(--surface, #f6f7f8);
-  --rt-selection: var(--selection, #f2f9df);
-  --rt-bg: #fff;
-  --rt-focus: #637d21;
-  --rt-danger: #b3261e;
-  --rt-radius: 10px;
+  --rt-accent: var(--accent);
+  --rt-ink: var(--ink);
+  --rt-muted: var(--muted);
+  --rt-border: var(--border);
+  --rt-surface: var(--surface);
+  --rt-selection: var(--selection);
+  --rt-bg: var(--card);
+  --rt-focus: var(--ink);
+  --rt-danger: var(--danger);
+  --rt-radius: 16px;
   --rt-quick: var(--quick, 140ms);
   container: rt / inline-size;
   display: flex;
@@ -83,7 +83,7 @@
 
 .rt-section-title {
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 /* ---------- 버튼 ---------- */
@@ -96,7 +96,7 @@
   min-height: 40px;
   padding: 0 14px;
   border: 1px solid var(--rt-border);
-  border-radius: 8px;
+  border-radius: 10px;
   background: var(--rt-bg);
   font-size: 13px;
   font-weight: 600;
@@ -107,12 +107,13 @@
 
 .rt-btn:hover {
   background: var(--rt-surface);
-  border-color: #cfd3d8;
+  border-color: var(--line);
 }
 
 .rt-btn--primary,
 .rt-btn--primary:hover {
   background: var(--rt-accent);
+  color: var(--bg);
   border-color: var(--rt-accent);
 }
 
@@ -124,7 +125,7 @@
 .rt-btn--ink:hover {
   background: var(--rt-ink);
   border-color: var(--rt-ink);
-  color: #fff;
+  color: var(--bg);
 }
 
 .rt-btn--ink:hover {
@@ -138,9 +139,9 @@
 
 .rt-btn--danger,
 .rt-btn--danger:hover {
-  border-color: var(--rt-danger);
-  background: var(--rt-danger);
-  color: #fff;
+  border-color: transparent;
+  background: var(--danger-soft);
+  color: var(--danger);
 }
 
 .rt-btn--wide {
@@ -167,7 +168,7 @@
   width: 40px;
   height: 40px;
   border: 1px solid transparent;
-  border-radius: 8px;
+  border-radius: 10px;
   background: transparent;
   cursor: pointer;
   transition: background var(--rt-quick), border-color var(--rt-quick);
@@ -184,7 +185,7 @@
   border: 0;
   background: none;
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 600;
   text-align: left;
   text-decoration: underline;
   text-decoration-color: var(--rt-accent);
@@ -210,15 +211,15 @@
 
 .rt-head__title {
   font-size: 20px;
-  font-weight: 750;
+  font-weight: 600;
   line-height: 1.4;
 }
 
 .rt-note {
   padding: 10px 14px;
-  border: 1px solid #f0c9c5;
+  border: 1px solid var(--danger-soft);
   border-radius: var(--rt-radius);
-  background: #fdf3f2;
+  background: var(--danger-soft);
   color: var(--rt-danger);
   font-size: 13px;
 }
@@ -241,7 +242,7 @@
 }
 
 .rt-resume__title {
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .rt-resume__actions {
@@ -255,7 +256,7 @@
   align-items: center;
   gap: 10px;
   padding: 40px 20px;
-  border: 1px dashed #d5d9de;
+  border: 1px dashed var(--line);
   border-radius: var(--rt-radius);
   text-align: center;
 }
@@ -270,7 +271,7 @@
 
 .rt-empty__title {
   font-size: 16px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .rt-empty__text {
@@ -323,7 +324,7 @@
 
 .rt-list__name {
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .rt-list__meta {
@@ -359,10 +360,10 @@
   height: 40px;
   padding: 0 12px;
   border: 1px solid var(--rt-border);
-  border-radius: 8px;
+  border-radius: 10px;
   background: var(--rt-bg);
   font-size: 15px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .rt-editor__actions {
@@ -374,7 +375,7 @@
 
 .rt-editor__empty {
   padding: 18px;
-  border: 1px dashed #d5d9de;
+  border: 1px dashed var(--line);
   border-radius: var(--rt-radius);
   color: var(--rt-muted);
   font-size: 13px;
@@ -429,23 +430,24 @@
 }
 
 .rt-chip strong {
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .rt-chip--strong {
   border-color: var(--rt-ink);
   background: var(--rt-ink);
-  color: #fff;
-  font-weight: 700;
+  color: var(--bg);
+  font-weight: 600;
 }
 
 .rt-chip--primary {
   border-color: var(--rt-accent);
   background: var(--rt-accent);
+  color: var(--bg);
 }
 
 .rt-chip--secondary {
-  border-color: #dfeebb;
+  border-color: var(--border);
   background: var(--rt-selection);
 }
 
@@ -482,7 +484,7 @@
   border-radius: 50%;
   background: var(--rt-surface);
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .rt-item__title {
@@ -494,7 +496,7 @@
 
 .rt-item__name {
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .rt-item__actions {
@@ -532,7 +534,7 @@
   height: 40px;
   padding: 0 10px;
   border: 1px solid var(--rt-border);
-  border-radius: 8px;
+  border-radius: 10px;
   background: var(--rt-bg);
   font-size: 14px;
   font-variant-numeric: tabular-nums;
@@ -555,7 +557,7 @@
 .rt-field__input:hover,
 .rt-name__input:hover,
 .rt-search:hover {
-  border-color: #cfd3d8;
+  border-color: var(--line);
 }
 
 .rt-field__input:disabled {
@@ -565,7 +567,7 @@
 
 .rt-field__input::placeholder,
 .rt-search__input::placeholder {
-  color: #9aa0a8;
+  color: var(--muted);
 }
 
 /* ---------- 운동 고르기 ---------- */
@@ -593,7 +595,7 @@
   height: 40px;
   padding: 0 12px;
   border: 1px solid var(--rt-border);
-  border-radius: 8px;
+  border-radius: 10px;
   background: var(--rt-bg);
   color: var(--rt-muted);
 }
@@ -643,7 +645,7 @@
 .rt-pill[aria-pressed='true']:hover {
   border-color: var(--rt-ink);
   background: var(--rt-ink);
-  color: #fff;
+  color: var(--bg);
   font-weight: 600;
 }
 
@@ -658,7 +660,7 @@
   max-height: 340px;
   overflow-y: auto;
   border: 1px solid var(--rt-border);
-  border-radius: 8px;
+  border-radius: 10px;
   background: var(--rt-bg);
 }
 
@@ -682,7 +684,7 @@
 
 .rt-option__name {
   font-size: 13px;
-  font-weight: 650;
+  font-weight: 600;
 }
 
 .rt-option__btn {
@@ -738,7 +740,7 @@
 
 .rt-template__name {
   font-size: 15px;
-  font-weight: 750;
+  font-weight: 600;
 }
 
 .rt-template__desc,
@@ -755,8 +757,9 @@
   padding: 4px 10px 4px 6px;
   border-radius: 999px;
   background: var(--rt-accent);
+  color: var(--bg);
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 /* ---------- 운동 진행 ---------- */
@@ -781,13 +784,13 @@
 
 .rt-session__title {
   font-size: 18px;
-  font-weight: 750;
+  font-weight: 600;
   line-height: 1.35;
 }
 
 .rt-session__clock {
   font-size: 18px;
-  font-weight: 700;
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
 
@@ -811,6 +814,7 @@
   height: 100%;
   border-radius: inherit;
   background: var(--rt-accent);
+  color: var(--bg);
   box-shadow: inset 0 0 0 1px rgb(24 27 32 / 0.18);
   transition: width 320ms var(--ease, ease-out);
 }
@@ -834,7 +838,7 @@
   padding: 16px;
   border-radius: var(--rt-radius);
   background: var(--rt-ink);
-  color: #fff;
+  color: var(--bg);
 }
 
 .rt-rest__info {
@@ -847,26 +851,26 @@
 .rt-rest__label {
   font-size: 13px;
   font-weight: 600;
-  color: var(--rt-accent);
+  color: var(--bg);
 }
 
 .rt-rest__time {
   font-size: 40px;
-  font-weight: 750;
+  font-weight: 600;
   line-height: 1.1;
   font-variant-numeric: tabular-nums;
 }
 
 .rt-rest__next {
   flex-basis: 100%;
-  color: #c9cdd3;
+  color: var(--bg);
   font-size: 12px;
 }
 
 .rt-rest__track {
   height: 6px;
   border-radius: 999px;
-  background: rgb(255 255 255 / 0.16);
+  background: color-mix(in srgb, var(--bg) 16%, transparent);
   overflow: hidden;
 }
 
@@ -874,7 +878,8 @@
   display: block;
   height: 100%;
   border-radius: inherit;
-  background: var(--rt-accent);
+  background: var(--bg);
+  color: var(--bg);
   transition: width 250ms linear;
 }
 
@@ -886,9 +891,9 @@
 
 .rt-rest .rt-btn {
   padding: 0 8px;
-  border-color: rgb(255 255 255 / 0.28);
+  border-color: color-mix(in srgb, var(--bg) 28%, transparent);
   background: transparent;
-  color: #fff;
+  color: var(--bg);
 }
 
 .rt-rest .rt-btn:hover {
@@ -897,14 +902,14 @@
 
 .rt-rest .rt-btn--ink,
 .rt-rest .rt-btn--ink:hover {
-  border-color: var(--rt-accent);
-  background: var(--rt-accent);
+  border-color: var(--bg);
+  background: var(--bg);
   color: var(--rt-ink);
   opacity: 1;
 }
 
 .rt-rest :focus-visible {
-  outline-color: var(--rt-accent);
+  outline-color: var(--bg);
 }
 
 .rt-current {
@@ -938,7 +943,7 @@
   align-items: center;
   justify-content: center;
   height: 220px;
-  border-radius: 8px;
+  border-radius: 10px;
   background: var(--rt-surface);
   overflow: hidden;
 }
@@ -957,7 +962,7 @@
 
 .rt-current__title {
   font-size: 18px;
-  font-weight: 750;
+  font-weight: 600;
   line-height: 1.4;
 }
 
@@ -974,7 +979,7 @@
   gap: 8px;
   padding: 8px;
   border: 1px solid var(--rt-border);
-  border-radius: 8px;
+  border-radius: 10px;
 }
 
 .rt-set[data-state='current'] {
@@ -984,13 +989,13 @@
 
 .rt-set[data-state='done'] {
   background: var(--rt-selection);
-  border-color: #dfeebb;
+  border-color: var(--border);
 }
 
 .rt-set__label {
   padding-left: 4px;
   font-size: 13px;
-  font-weight: 700;
+  font-weight: 600;
   white-space: nowrap;
 }
 
@@ -1003,10 +1008,10 @@
   min-height: 40px;
   padding: 0 10px;
   border: 1px solid var(--rt-ink);
-  border-radius: 8px;
+  border-radius: 10px;
   background: var(--rt-bg);
   font-size: 13px;
-  font-weight: 700;
+  font-weight: 600;
   white-space: nowrap;
   cursor: pointer;
   transition: background var(--rt-quick);
@@ -1014,18 +1019,20 @@
 
 .rt-set__check:hover {
   background: var(--rt-accent);
+  color: var(--bg);
 }
 
 .rt-set[data-state='current'] .rt-set__check {
   border-color: var(--rt-accent);
   background: var(--rt-accent);
+  color: var(--bg);
 }
 
 .rt-set__check:disabled,
 .rt-set__check:disabled:hover {
   border-color: transparent;
   background: transparent;
-  color: #4b6014;
+  color: var(--muted);
   cursor: default;
 }
 
@@ -1067,7 +1074,7 @@
 .rt-next__name {
   grid-area: name;
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .rt-next__meta {
@@ -1102,11 +1109,12 @@
   height: 48px;
   border-radius: 50%;
   background: var(--rt-accent);
+  color: var(--bg);
 }
 
 .rt-summary__title {
   font-size: 22px;
-  font-weight: 750;
+  font-weight: 600;
   line-height: 1.35;
 }
 
@@ -1125,7 +1133,7 @@
 .rt-stat {
   padding: 12px 8px;
   border: 1px solid var(--rt-border);
-  border-radius: 8px;
+  border-radius: 10px;
 }
 
 .rt-stat dt {
@@ -1135,7 +1143,7 @@
 
 .rt-stat dd {
   font-size: 20px;
-  font-weight: 750;
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
 
@@ -1308,3 +1316,5 @@
     scroll-behavior: auto !important;
   }
 }
+
+.rt-btn, .rt-icon-btn, .rt-set__check {border-radius:999px}

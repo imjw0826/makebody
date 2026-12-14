@@ -1,5 +1,14 @@
-import { useEffect, useRef, useState } from "react";
-import { Search, Star, ArrowUpRight, LayoutGrid, List, ChevronLeft, ChevronRight } from "lucide-react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
+import {
+  Search,
+  Star,
+  ArrowUpRight,
+  LayoutGrid,
+  List,
+  ChevronLeft,
+  ChevronRight,
+} from "lucide-react";
+import { muscles } from "../data/exercises";
 import { exerciseMedia, exerciseMediaUrl } from "./ExerciseAnimation";
 import type { Exercise } from "../data/exercises";
 interface Props {
@@ -8,7 +17,7 @@ interface Props {
   items: Exercise[];
   query: string;
   onQuery: (value: string) => void;
-  selectedId?: string;
+  filters: ReactNode;
   onSelect: (id: string) => void;
   favorites: string[];
   onFavorite: (id: string) => void;
@@ -17,21 +26,32 @@ interface Props {
   reset: () => void;
 }
 export default function ExerciseList(p: Props) {
-  const rows = useRef<HTMLDivElement>(null);
+  const start = useRef<HTMLElement>(null);
+  const changePage = (next: number) => {
+    setPage(next);
+    start.current?.scrollIntoView({ block: "start" });
+  };
   const [page, setPage] = useState(0);
-  const filterKey = p.items.map(item => item.id).join(",");
+  const filterKey = p.items.map((item) => item.id).join(",");
   const pageCount = Math.max(1, Math.ceil(p.items.length / 12));
   const currentPage = Math.min(page, pageCount - 1);
-  const visibleItems = p.view === "grid" ? p.items.slice(currentPage * 12, (currentPage + 1) * 12) : p.items;
-  useEffect(() => { setPage(0); }, [filterKey]);
+  const visibleItems =
+    p.view === "grid"
+      ? p.items.slice(currentPage * 12, (currentPage + 1) * 12)
+      : p.items;
   useEffect(() => {
-    if (p.view !== "list") return;
-    const selected = rows.current?.querySelector<HTMLElement>(".selected");
-    if (rows.current && selected) rows.current.scrollTop = Math.max(0, selected.offsetTop - 80);
-  }, [p.selectedId, p.items.length, p.view]);
+    setPage(0);
+  }, [filterKey]);
   return (
-    <section className={`exercise-list panel ${p.view === "grid" ? "exercise-list--grid" : ""}`} aria-label="운동 목록">
+    <section
+      ref={start}
+      className={`exercise-list panel ${p.view === "grid" ? "exercise-list--grid" : ""}`}
+      aria-label="운동 목록"
+    >
       <div className="list-tools">
+        <h1>
+          운동 라이브러리 <span aria-live="polite">{p.items.length}개</span>
+        </h1>
         <label className="search-box">
           <Search size={19} />
           <input
@@ -42,38 +62,63 @@ export default function ExerciseList(p: Props) {
             onChange={(e) => p.onQuery(e.target.value)}
           />
         </label>
-        <div className="view-switch" role="group" aria-label="운동 목록 보기 방식">
-          <button aria-label="격자 보기" aria-pressed={p.view === "grid"} onClick={() => p.onView("grid")}><LayoutGrid size={15} />격자</button>
-          <button aria-label="목록 보기" aria-pressed={p.view === "list"} onClick={() => p.onView("list")}><List size={15} />목록</button>
-        </div>
-        <div className="list-count">
-          <span aria-live="polite">
-            운동 <strong>{p.items.length}</strong>개
-          </span>
+        <button
+          className={`favorite-filter ${p.onlyFavorites ? "active" : ""}`}
+          aria-label="즐겨찾기"
+          aria-pressed={p.onlyFavorites}
+          onClick={p.onOnlyFavorites}
+        >
+          <Star size={17} />
+          <span>즐겨찾기</span>
+        </button>
+        <div
+          className="view-switch"
+          role="group"
+          aria-label="운동 목록 보기 방식"
+        >
           <button
-            className={`favorite-filter ${p.onlyFavorites ? "active" : ""}`}
-            aria-pressed={p.onlyFavorites}
-            onClick={p.onOnlyFavorites}
+            aria-label="격자 보기"
+            aria-pressed={p.view === "grid"}
+            onClick={() => p.onView("grid")}
           >
-            <Star size={14} />
-            즐겨찾기
+            <LayoutGrid size={17} />
+          </button>
+          <button
+            aria-label="목록 보기"
+            aria-pressed={p.view === "list"}
+            onClick={() => p.onView("list")}
+          >
+            <List size={17} />
           </button>
         </div>
       </div>
-      <div className="exercise-rows" ref={rows}>
+      {p.filters}
+      <div className="exercise-rows">
         {p.items.length ? (
           visibleItems.map((item) => (
-            <div
-              key={item.id}
-              className={`exercise-row ${p.selectedId === item.id ? "selected" : ""}`}
-            >
+            <div key={item.id} className="exercise-row">
               <button
                 className="row-select"
                 onClick={() => p.onSelect(item.id)}
-                aria-pressed={p.selectedId === item.id}
+                aria-haspopup="dialog"
               >
                 <span className="exercise-symbol">
-                  <img src={exerciseMediaUrl(item.id, exerciseMedia(item.id).poster)} alt="" loading="lazy" decoding="async" width="64" height="64" />
+                  <span className="target-label">
+                    {item.primaryMuscles
+                      .map((id) => muscles.find((m) => m.id === id)?.name)
+                      .join(" · ")}
+                  </span>
+                  <img
+                    src={exerciseMediaUrl(
+                      item.id,
+                      exerciseMedia(item.id).poster,
+                    )}
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                    width="720"
+                    height="720"
+                  />
                 </span>
                 <span className="row-copy">
                   <strong>{item.name}</strong>
@@ -102,11 +147,31 @@ export default function ExerciseList(p: Props) {
           </div>
         )}
       </div>
-      {p.view === "grid" && p.items.length > 0 && <nav className="grid-pagination" aria-label="운동 목록 페이지">
-        <button className="button" aria-label="이전 운동 페이지" disabled={currentPage === 0} onClick={() => setPage(currentPage - 1)}><ChevronLeft size={15} />이전</button>
-        <span aria-live="polite">{currentPage + 1} / {pageCount}</span>
-        <button className="button" aria-label="다음 운동 페이지" disabled={currentPage + 1 >= pageCount} onClick={() => setPage(currentPage + 1)}>다음<ChevronRight size={15} /></button>
-      </nav>}
+      {p.view === "grid" && p.items.length > 0 && (
+        <nav className="grid-pagination" aria-label="운동 목록 페이지">
+          <button
+            className="button"
+            aria-label="이전 운동 페이지"
+            disabled={currentPage === 0}
+            onClick={() => changePage(currentPage - 1)}
+          >
+            <ChevronLeft size={15} />
+            이전
+          </button>
+          <span aria-live="polite">
+            {currentPage + 1} / {pageCount}
+          </span>
+          <button
+            className="button"
+            aria-label="다음 운동 페이지"
+            disabled={currentPage + 1 >= pageCount}
+            onClick={() => changePage(currentPage + 1)}
+          >
+            다음
+            <ChevronRight size={15} />
+          </button>
+        </nav>
+      )}
     </section>
   );
 }

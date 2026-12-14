@@ -1,3 +1,5 @@
+import "@fontsource-variable/geist/index.css";
+import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
 import React from "react";
 import ReactDOM from "react-dom/client";
 import App from "./App";

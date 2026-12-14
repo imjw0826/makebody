@@ -80,11 +80,13 @@ function webpSize(data) {
   throw new Error('Missing WebP image');
 }
 
+if (!options['--ids'] && (new Set(ids).size !== ids.length || ids.length !== Object.keys(media).length)) throw new Error('Catalogue/manifest count mismatch or duplicate IDs');
+const seen = new Set();
 let frameTotal = 0;
 for (const id of ids) {
   const entry = media[id];
   if (!entry || entry.kind !== 'illustrated-gif' || entry.playbackMode !== 'two-pose' || entry.frameCount !== 2 || entry.columns !== 2) throw new Error(`Expected two-pose animation: ${id}`);
-  if (entry.width !== 720 || entry.height !== 720 || !entry.sourceCommit?.startsWith('bdef819') || entry.upscaledFrom?.width !== 360 || entry.upscaledFrom?.height !== 360) throw new Error(`Expected restored 2x resolution media: ${id}`);
+  if (entry.width !== 720 || entry.height !== 720 || entry.artwork !== 'form-studio-v1') throw new Error(`Expected new 720px FORM illustration: ${id}`);
   if (entry.durations.length !== entry.frameCount || entry.durations.some(ms => !Number.isFinite(ms) || ms < 30 || ms % 10)) throw new Error(`Invalid timing: ${id}`);
   if (entry.durations.some(ms => ms !== 900)) throw new Error(`Expected 900ms pose holds: ${id}`);
   for (const key of ['gif', 'atlas', 'poster']) {
@@ -93,6 +95,8 @@ for (const id of ids) {
     const data = fs.readFileSync(file);
     if (key === 'gif') {
       if (createHash('sha256').update(data).digest('hex').slice(0, 16) !== entry.mediaRevision) throw new Error(`Stale media cache revision: ${id}`);
+      if (seen.has(entry.mediaRevision)) throw new Error(`Duplicate animation: ${id}`);
+      seen.add(entry.mediaRevision);
       const actual = gifInfo(data);
       if (actual.width !== entry.width || actual.height !== entry.height || actual.loop !== 0 || JSON.stringify(actual.durations) !== JSON.stringify(entry.durations)) throw new Error(`GIF/manifest mismatch: ${id}`);
     } else {

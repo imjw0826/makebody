@@ -1,3 +1,5 @@
+> 이전 버전의 작업 기록입니다. 현재 그림과 재생 방식은 [미디어 문서](docs/IMAGE_RESOLUTION.md)를 참고하세요.
+
 # Anatomical animation sprite prompts
 
 Active assets: `public/anatomy/*.gif`; original ImageGen sheets: `design/animation-sheets/*.png`. Built-in ImageGen mode, November 15, 2026. Previous skin-tone still illustrations have been superseded.

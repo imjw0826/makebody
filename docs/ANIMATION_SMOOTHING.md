@@ -1,3 +1,5 @@
+> 이전 버전의 작업 기록입니다. 현재 그림과 재생 방식은 [미디어 문서](IMAGE_RESOLUTION.md)를 참고하세요.
+
 > Current release: the artwork and motion from bdef819 are restored, then spatially upscaled to 720px. This document describes the native 360px inputs before that final upscale. See [IMAGE_RESOLUTION.md](IMAGE_RESOLUTION.md) for current export and validation commands.
 
 # Animation processing and quality limits
