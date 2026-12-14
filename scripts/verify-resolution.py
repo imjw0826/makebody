@@ -13,14 +13,17 @@ def original(file):
 
 
 manifest = json.loads((ROOT / "src/data/exercise-media.json").read_text())
-if any(entry.get("artwork") != "form-studio-v1" for entry in manifest.values()):
+if any(
+    entry.get("artwork") not in {"form-studio-v1", "imagegen-atlas-v1"}
+    for entry in manifest.values()
+):
     baseline = json.loads(original("src/data/exercise-media.json"))
     assert set(manifest) == set(baseline)
 worst = 0
 frames = 0
 for id, entry in manifest.items():
     after = Image.open(ROOT / "public" / entry["gif"])
-    if entry.get("artwork") == "form-studio-v1":
+    if entry.get("artwork") in {"form-studio-v1", "imagegen-atlas-v1"}:
         assert (
             entry["frameCount"] == after.n_frames == 2
             and entry["playbackMode"] == "two-pose"

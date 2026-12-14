@@ -35,7 +35,11 @@ original_pose_total = 0
 for id in ids:
     entry = manifest[id]
     gif = Image.open(args.media_dir / Path(entry["gif"]).name)
-    mode = "RGBA" if entry.get("artwork") == "form-studio-v1" else "RGB"
+    mode = (
+        "RGBA"
+        if entry.get("artwork") in {"form-studio-v1", "imagegen-atlas-v1"}
+        else "RGB"
+    )
     atlas = Image.open(args.media_dir / Path(entry["atlas"]).name).convert(mode)
     poster = Image.open(args.media_dir / Path(entry["poster"]).name).convert(mode)
     assert (
@@ -69,9 +73,14 @@ for id in ids:
             # Match the GIF's white background and 256-colour palette.
             background = Image.new("RGB", tile.size, "white")
             background.paste(tile, mask=tile.getchannel("A"))
-            tile = background.convert("P", palette=Image.Palette.ADAPTIVE).convert(
-                "RGB"
-            )
+            if entry["artwork"] == "imagegen-atlas-v1":
+                tile = background.quantize(method=Image.Quantize.MAXCOVERAGE).convert(
+                    "RGB"
+                )
+            else:
+                tile = background.convert("P", palette=Image.Palette.ADAPTIVE).convert(
+                    "RGB"
+                )
         assert rgb.tobytes() == tile.tobytes(), (id, "atlas", i)
         frames.append(np.asarray(rgb, dtype=np.int16))
         hashes.append(hashlib.sha256(rgb.tobytes()).hexdigest())

@@ -1,0 +1,486 @@
+{
+  "templates": {
+    "1": "Exercise anatomy atlas. Redraw in an ORIGINAL clean medical illustration style, using the supplied exercise photo sheet only to trace the mechanics: study joint landmarks, weights, grip, apparatus geometry, supports, cables and attachment points. Follow the specific variation, sequence and camera below. No photographic pixels, background, clothing, faces or branding from the reference. \nONE 2:1 wide, horizontal image. Exactly TWO equal adjacent square halves with ONE complete, full-body figure per half. Pure white background. Center each pose in its own square with space on every edge including the center seam. Fixed camera angle, equipment, athlete size and ground height in both panels, as consecutive frames of one exercise. No cropping, no dividing line, no text, numbers, arrows, labels or graphical elements.\nSame athletic adult male anatomical model, bare feet, fitted plain black shorts. HEAD IS A COMPLETELY FEATURELESS SMOOTH BLANK WHITE EGG SHAPE, NO facial details at all, absolutely no eyes, nose, lips, ears, jaw details, hair, marks or mask seams. Very clean textbook line art: fine smooth continuous graphite outlines, anatomically realistic human proportions and muscle shapes, selective inner contours on major muscle groups, minimal soft light gray shading on white. No hatching, no sketch marks, no fiber lines, no texture, veins, busy shading or skin color. Red highlights on anatomical working muscles in BOTH frames, remaining body gray-white. Hardware gray and black, clean and structurally accurate, solid supports and identical connections. ",
+    "2": "Exercise anatomy atlas. Redraw in an ORIGINAL clean medical illustration style, using the exercise-specific technical description below based on reference photos only to trace the mechanics: study joint landmarks, weights, grip, apparatus geometry, supports, cables and attachment points. Follow the specific variation, sequence and camera below. Isolate ONLY the exercising figure and the actual equipment being used against pure paper white. Omit every object in the environment, even if visible in the reference: no gym interior, floor surface, flooring, wall, extra weights, spare equipment, text, brands, logos or storage racks. No photographic pixels, clothing or faces from the reference. \nONE 2:1 wide, horizontal image. Exactly TWO equal adjacent square halves with ONE complete, full-body figure per half. Pure white background. Center each pose in its own square with space on every edge including the center seam. Fixed camera angle, equipment, athlete size and ground height in both panels, as consecutive frames of one exercise. No cropping, no dividing line, no text, numbers, arrows, labels or graphical elements.\nSame athletic adult male anatomical model, bare feet, fitted plain black shorts. HEAD IS A COMPLETELY FEATURELESS SMOOTH BLANK WHITE EGG SHAPE, NO facial details at all, absolutely never draw ears anywhere on the egg-shaped head, no eyes, nose, lips, ears, jaw details, hair, marks or mask seams. Very clean textbook line art: fine smooth continuous graphite outlines, anatomically realistic human proportions and muscle shapes, selective inner contours on major muscle groups, minimal soft light gray shading on white. No hatching, no sketch marks, no fiber lines, no texture, veins, busy shading or skin color. Red highlights on anatomical working muscles in BOTH frames, remaining body gray-white. Hardware gray and black, clean and structurally accurate, solid supports and identical connections. ",
+    "3": "Exercise anatomy atlas. Redraw in an ORIGINAL clean medical illustration style, using the supplied exercise photo sheet only to trace the mechanics: study joint landmarks, weights, grip, apparatus geometry, supports, cables and attachment points. Follow the specific variation, sequence and camera below. Isolate ONLY the exercising figure and the actual equipment being used against pure paper white. Omit every object in the environment, even if visible in the reference: no gym interior, floor surface, flooring, wall, extra weights, spare equipment, text, brands, logos or storage racks. No photographic pixels, clothing or faces from the reference. \nONE 2:1 wide, horizontal image. Exactly TWO equal adjacent square halves with ONE complete, full-body figure per half. Pure white background. Center each pose in its own square with space on every edge including the center seam. Fixed camera angle, equipment, athlete size and ground height in both panels, as consecutive frames of one exercise. No cropping, no dividing line, no text, numbers, arrows, labels or graphical elements.\nSame athletic adult male anatomical model, bare feet, fitted plain black shorts. HEAD IS A COMPLETELY FEATURELESS SMOOTH BLANK WHITE EGG SHAPE, NO facial details at all, absolutely never draw ears anywhere on the egg-shaped head, no eyes, nose, lips, ears, jaw details, hair, marks or mask seams. Very clean textbook line art: fine smooth continuous graphite outlines, anatomically realistic human proportions and muscle shapes, selective inner contours on major muscle groups, minimal soft light gray shading on white. No hatching, no sketch marks, no fiber lines, no texture, veins, busy shading or skin color. Red highlights on anatomical working muscles in BOTH frames, remaining body gray-white. Hardware gray and black, clean and structurally accurate, solid supports and identical connections. "
+  },
+  "exercises": {
+    "push-up": {
+      "template": 1,
+      "direction": "Push-up. Standard bodyweight push-up. Low three-quarter side view slightly from the front, head towards the LEFT in BOTH panels. Both hands planted flat slightly wider than the shoulders, legs straight together with toes firmly on floor, head in line with spine. LEFT half: top position, straight arms, shoulders over palms, rigid straight plank from head through hips to heels. RIGHT half: lowered position with chest just above floor and elbows bent back near 90 degrees, forearms vertical, body still straight. Palms and toes fixed between poses. No equipment. Highlight pectoralis major in vivid red on both sides of chest and triceps and anterior deltoid in lighter red."
+    },
+    "knee-push-up": {
+      "template": 2,
+      "direction": "Bent-knee Push-up. Bent-knee Push-up. Low front three-quarter side view. Facing left both panels. Push-up on knees with both knees resting on floor, shins raised and feet together in air. Hands flat just wider than shoulders. LEFT arms extended, shoulders, hips and knees in one rigid line. RIGHT bend elbows back 90 degrees lowering entire straight torso until chest almost touches floor, knees stay planted. Red pectorals, lighter red anterior deltoids and triceps. ABSOLUTELY NOTHING BUT TWO KNEELING FIGURES ON INFINITE WHITE. No platform, ground, gym, plates or hardware whatsoever. Keep toes clear of all objects."
+    },
+    "dumbbell-chest-press": {
+      "template": 2,
+      "direction": "Dumbbell Chest Press. Dumbbell Chest Press. Three-quarter side view slightly elevated, head on right. Lying face up along flat padded weight bench, back supported, knees bent feet planted on floor, one matching dumbbell in EACH hand. LEFT elbows bent 90 degrees out to sides and forearms vertical, weights flanking chest. RIGHT both arms extended vertically above chest bringing dumbbells close together but distinct. Both chest pectorals red, front deltoids and triceps lighter red. Keep outline of egg head uninterrupted with no ears. Front three quarter view from just above foot of bench."
+    },
+    "incline-dumbbell-press": {
+      "template": 1,
+      "direction": "Incline Dumbbell Chest Press. Incline Dumbbell Chest Press. Three-quarter front view, both panels seated leaning back against the SAME adjustable incline bench with backrest angled 45 degrees above horizontal, feet on floor. One matching dumbbell in each hand, overhand grip. LEFT elbows flexed, forearms vertical, weights level with upper chest on either side. RIGHT both arms extended vertically towards ceiling above shoulders, weights brought close together. Red upper pectorals, lighter red front shoulders and triceps."
+    },
+    "dumbbell-fly": {
+      "template": 2,
+      "direction": "Lying Dumbbell Chest Fly. Lying Dumbbell Chest Fly. Dumbbell chest fly. View from above and slightly toward foot end of a flat padded bench. Lying face up on bench, head supported, knees bent and feet planted. Two matching dumbbells, one in each hand with palms facing each other. LEFT arms nearly straight raised vertically above chest, dumbbells together but separate. RIGHT arms spread horizontally out to opposite sides of torso at chest height, T shape with only a slight elbow bend, weights far apart. NO pressing. Highlight pectoralis major in red and anterior deltoids in pale red. Draw ONLY the athlete, dumbbells and a flat bench. No rack, posts or plates. Blank egg head without ears."
+    },
+    "machine-chest-press": {
+      "template": 2,
+      "direction": "Seated Machine Chest Press. Seated chest press machine. Three quarter side view of seated subject pressing two handles forward from chest. Body upright against backrest on machine seat. Each hand firmly grasps a grip permanently connected to a metal lever, one rigid curved tube from handle down to its fixed hinge at base of machine. Each lever must stay physically connected from pivot to handle and hand in both frames. LEFT elbows back 90 degrees hands at chest. RIGHT arms straight forward at chest level, levers rotated forward from base. Highlight pectorals red, shoulders and triceps pale red."
+    },
+    "one-arm-dumbbell-row": {
+      "template": 2,
+      "direction": "Single-arm Dumbbell Row. Single-arm Dumbbell Row. Single-arm dumbbell row on flat bench. Rear three-quarter side view facing left, see back muscles clearly. His far hand AND far knee braced on bench. Near foot on floor with near arm holding exactly ONE dumbbell, back flat nearly horizontal. LEFT near arm hangs straight down holding dumbbell under shoulder. RIGHT pull same weight to ribs with elbow bent and drawn back and up past torso, upper arm parallel to torso. Highlight near latissimus dorsi and middle trapezius red, biceps and rear deltoid pale red."
+    },
+    "incline-reverse-fly": {
+      "template": 2,
+      "direction": "Incline Dumbbell Reverse Fly. Incline Dumbbell Reverse Fly. Incline reverse fly, elevated rear three-quarter view. Lying FACE DOWN chest supported against incline bench angled 35 degrees, feet firmly on floor, back facing camera. One dumbbell per hand. LEFT both arms hanging vertically under shoulders. RIGHT arms spread WIDE to sides in T at shoulder level with slight elbow bend while squeezing shoulder blades. Red posterior deltoids, middle trapezius and rhomboids. Use a gently inclined bench, chest lying along long pad."
+    },
+    "machine-high-row": {
+      "template": 3,
+      "direction": "Seated Machine High Back Row. Seated Machine High Back Row. Plate-loaded high row machine. Three-quarter rear view, seated facing station, chest against pad. Hands gripping independent high lever handles. LEFT both arms reaching diagonally up and forward to grip. RIGHT elbows pulled down and back behind torso, grips near chest, levers pivoting toward athlete. Feet planted. Emphasize red latissimus dorsi and mid trapezius. Pale red biceps and rear deltoids."
+    },
+    "chin-up": {
+      "template": 2,
+      "direction": "Chin-up. Chin-up. Chin-up. Rear three-quarter view, full body including feet and simple rigid overhead horizontal bar. Grip shoulder width, UNDERHAND supinated palms facing himself, legs hanging clear of ground. LEFT dead hang with both elbows straight overhead. RIGHT elbows flexed downward close to torso, body raised, chin just above bar. Bar fixed at identical position at top of both halves, no other equipment. Highlight latissimus dorsi and biceps brachii red."
+    },
+    "pull-up": {
+      "template": 2,
+      "direction": "Pull-up. Pull-up. Wide overhand grip pull-up. Rear view with slight angle, show entire back and full body feet off ground, gripping a horizontal overhead steel bar, palms facing AWAY, hands wider than shoulder width. LEFT arms fully extended overhead in dead hang. RIGHT pull body up to chin above bar, elbows bent out and down. Same horizontal bar fixed high near top edge of each panel. Red latissimus dorsi, paler red biceps."
+    },
+    "dumbbell-front-raise": {
+      "template": 2,
+      "direction": "Dumbbell Front Raise. Dumbbell Front Raise. Standing two-arm dumbbell front raise. Side three-quarter view, facing right. Maintain upright body. LEFT two matching dumbbells in front of thighs, one per hand, pronated grip. RIGHT both nearly straight arms reach FORWARD horizontally, dumbbells at shoulder level out in front, palms down, not sideways. Vivid red anterior deltoid muscles. Both arms move together, even though reference alternates."
+    },
+    "dumbbell-lateral-raise": {
+      "template": 2,
+      "direction": "Dumbbell Lateral Raise. Dumbbell Lateral Raise. Standing two-arm dumbbell lateral raise. Front view. LEFT upright with one dumbbell in each hand hanging beside thighs, palms inward. RIGHT both arms extended OUT SIDEWAYS in broad T shape at shoulder level with very slight elbow bend, palms down, weights at shoulder level. Emphasize red lateral deltoid muscles."
+    },
+    "seated-dumbbell-press": {
+      "template": 2,
+      "direction": "Seated Dumbbell Overhead Press. Seated Dumbbell Overhead Press. Front three-quarter view. Seated upright against almost vertical padded bench backrest with feet planted. Two matching dumbbells. LEFT elbows bent 90 degrees, forearms vertical, one dumbbell just outside each shoulder at ear height. RIGHT both arms straighten upwards, weights directly overhead. Red deltoids, pale red triceps."
+    },
+    "kettlebell-overhead-press": {
+      "template": 2,
+      "direction": "Single-arm Kettlebell Overhead Press. Single-arm Kettlebell Overhead Press. Single-arm standing kettlebell strict press. Front three-quarter facing camera. Feet shoulder width. ONE kettlebell only, same working hand on viewer LEFT in both poses. LEFT bell in front rack beside shoulder, elbow bent under wrist. RIGHT arm extended vertically overhead, bell resting against back of forearm, wrist straight. Nonworking arm always relaxed by side. Red deltoid of pressing shoulder, paler red triceps."
+    },
+    "hammer-curl": {
+      "template": 2,
+      "direction": "Dumbbell Hammer Curl. Dumbbell hammer curl. Completely smooth featureless white oval head like an egg on neck without ears. Front view. Stand holding two dumbbells by sides with palms facing each other at all times. LEFT elbows extended down, palms facing thighs with neutral grip dumbbells seen END ON from front. RIGHT elbows flex, both dumbbells curled toward shoulders thumb-up in vertical hammer grip. Upper arms pinned to sides. Biceps and brachialis red."
+    },
+    "seated-dumbbell-curl": {
+      "template": 2,
+      "direction": "Seated Dumbbell Biceps Curl. Seated Dumbbell Biceps Curl. Seated dumbbell biceps curl. Front three-quarter view. Seated on bench with upright back support, feet flat, arms just outside thighs. LEFT arms straight down holding one dumbbell in each hand with palms facing forward. RIGHT both elbows flexed lifting dumbbells toward shoulders with palms facing up, upper arms remain vertical and elbows fixed beside ribs. Red biceps brachii."
+    },
+    "machine-biceps-curl": {
+      "template": 3,
+      "direction": "Seated Machine Biceps Curl. Seated biceps curl machine with two elevated horizontal upper arm support pads, elbows stay on pads at shoulder level. Both hands hold grips on rotating levers above pads in front. LEFT elbows straightened diagonally up and forward. RIGHT flex both elbows to bring grips back towards temples. No loose weights. Highlight biceps on front of upper arms RED.",
+      "edit": "Keep the supplied 2:1 two-panel exercise illustration exactly as it is, especially the featureless egg-shaped heads without any features or ears, smooth grayscale shading, clean outlines, white background and black shorts. Preserve both poses, all equipment, dimensions, framing, and all anatomy shapes. Change ONLY the existing muted red muscle highlights on the biceps of the upper arms on both figures to a vivid saturated scarlet red with subtle shading. Do not color any new areas. No text."
+    },
+    "lying-barbell-triceps-extension": {
+      "template": 3,
+      "direction": "Lying Barbell Triceps Extension. Supine barbell skull crusher, strict side view. Trace forearm angle carefully. BOTH upper arms stay vertical. LEFT bar straight up held over shoulders. RIGHT forearms fold back toward blank egg head, bar very close to forehead, elbows stay high. Triceps red, flat bench with no extra equipment."
+    },
+    "overhead-dumbbell-triceps-extension": {
+      "template": 2,
+      "direction": "Standing Overhead Dumbbell Triceps Extension. Standing Overhead Dumbbell Triceps Extension. Standing two-hand overhead triceps extension with exactly ONE vertical dumbbell. Side view from slightly behind, upper arms vertical beside ears throughout. LEFT arms straight up, hands cupping underside of upper disk together, dumbbell overhead. RIGHT elbows bend deeply lowering dumbbell behind head toward upper back without moving upper arms. Red triceps brachii."
+    },
+    "dumbbell-triceps-kickback": {
+      "template": 2,
+      "direction": "Dumbbell Triceps Kickback. One-arm dumbbell triceps kickback. Side view, standing bent forward one knee and one hand braced on horizontal bench. Other elbow high, pinned alongside ribs, overhand neutral grip ONE dumbbell. LEFT forearm hangs vertically. RIGHT straighten working arm backward to horizontal, keeping upper arm parallel to flat torso. Red triceps on working arm."
+    },
+    "cable-triceps-pressdown": {
+      "template": 3,
+      "direction": "Cable Triceps Pressdown. Cable Triceps Pressdown. Standing cable triceps pressdown. Side view facing high pulley column. Both hands overhand grip on ONE short horizontal straight bar suspended from taut cable from high pulley above head. Keep elbows pressed to sides and shoulders still. LEFT elbows bent 90 degrees, forearms horizontal, handle just below chest. RIGHT press handle down to front of thighs, elbows straight. Red triceps brachii only."
+    },
+    "machine-triceps-extension": {
+      "template": 3,
+      "direction": "Seated Machine Triceps Extension. Seated triceps machine extension, slightly elevated front three-quarter view. Upper arms supported on two padded rests diagonally forward at shoulder height with elbows on pivots, grip lever handles at each side. LEFT elbows bent, handles above shoulders near head. RIGHT extend both elbows to move handles forward away from head, upper arms remain supported, lever arms connected to machine. Red triceps on backs of upper arms."
+    },
+    "bodyweight-squat": {
+      "template": 2,
+      "direction": "Bodyweight Squat. Bodyweight Squat. Bodyweight air squat, side three-quarter view facing right. No equipment, both arms extended straight forward for balance. LEFT standing tall feet shoulder width, toes slightly out. RIGHT full squat with hips back and down, thighs parallel with floor, knees tracking toes, heels planted, neutral spine. Red quadriceps and gluteus maximus visible through cutaway shading on shorts."
+    },
+    "dumbbell-front-squat": {
+      "template": 2,
+      "direction": "Dumbbell Front Squat. Double dumbbell front squat. Front three-quarter side view, feet shoulder-width toes slightly out. Hold TWO dumbbells resting at shoulders in front rack, one in each hand, elbows angled forward, weights stay at shoulders in BOTH panels. LEFT standing tall. RIGHT squat with hips back until thighs parallel with floor, heels flat, chest lifted. Highlight quadriceps and gluteus maximus red under shorts."
+    },
+    "dumbbell-goblet-squat": {
+      "template": 2,
+      "direction": "Dumbbell Goblet Squat. Single dumbbell goblet squat. Front three-quarter view. Hold ONE dumbbell VERTICALLY in front of sternum, both palms supporting the upper plate, elbows down, weight close against chest throughout. LEFT standing tall, feet shoulder width apart. RIGHT hips lowered, thighs parallel to floor, heels flat, knees tracking outward, elbows inside knees, back straight. Highlight quadriceps and glutes red through shorts."
+    },
+    "forward-lunge": {
+      "template": 2,
+      "direction": "Bodyweight Forward Lunge. Bodyweight forward lunge, side view facing right. Hands on hips, torso upright. LEFT stand tall feet hip width side by side. RIGHT near foot steps far forward, front foot flat, bend BOTH knees to 90 degrees so back knee hovers just above floor, back heel lifted. Red quadriceps and gluteus maximus through shorts."
+    },
+    "dumbbell-lunge": {
+      "template": 2,
+      "direction": "Dumbbell Lunge. Dumbbell forward lunge. Three-quarter side view looking right. Hold two matching dumbbells at sides, arms straight down in BOTH panels. LEFT standing upright with feet together. RIGHT one large step forward with near leg and both knees bent to about 90 degrees, front foot flat, rear heel elevated, rear knee just above floor, torso upright. Red quadriceps and gluteus maximus through black shorts."
+    },
+    "bulgarian-split-squat": {
+      "template": 2,
+      "direction": "Dumbbell Bulgarian Split Squat. Bulgarian split squat holding ONE dumbbell vertically in goblet grip at chest with two hands. Side view facing left, rear foot shoeless with instep resting on top of a low horizontal workout bench behind him, front foot well forward on floor in both panels. LEFT front leg extended, body upright, rear knee bent. RIGHT lower hips until front thigh parallel to floor, rear knee near floor, back foot stays on bench. Red quadriceps and glutes on front leg through shorts. Only the one dumbbell near the chest. Long padded bench on the rear foot side, with two vertical supports and T-shaped steel feet."
+    },
+    "dumbbell-lateral-lunge": {
+      "template": 2,
+      "direction": "Dumbbell Lateral Lunge. In BOTH panels, including the standing figure, mark BOTH QUADRICEPS on the fronts of BOTH thighs with a bright saturated anatomical scarlet red fill. No other red. Front view, exactly one dumbbell in each hand, straight arms. Left panel stand tall upright feet hip width, both weights hanging beside thighs. Right panel step far to viewer's right and sink deeply into a side lunge on that leg, bending viewer-right knee and hip with thigh horizontal, torso inclines forward. Other leg extends straight far to viewer-left, toes forward, both feet flat, weights on either side of bent shin. Keep both sets of quadriceps vividly RED in BOTH figures. Only one man per panel."
+    },
+    "glute-bridge": {
+      "template": 2,
+      "direction": "Glute Bridge. Bodyweight glute bridge. Low side view, head on left facing ceiling, arms resting flat on floor alongside body, knees bent feet planted hip width. LEFT lying supine with hips and back flat on floor. RIGHT press heels down and lift pelvis until shoulders hips knees make a straight upward slope, knees bent, shoulders remain on floor. Red gluteus maximus visible through black shorts, hamstrings pale red. No equipment."
+    },
+    "dumbbell-hip-thrust": {
+      "template": 2,
+      "direction": "Bench Dumbbell Hip Thrust. Double dumbbell hip thrust. Side view. Shoulder blades rest against padded edge of low flat bench behind him, feet planted on floor in front, knees bent. One dumbbell held in each hand, resting on each hip crease throughout. LEFT seated low with butt near ground, back leaning on bench. RIGHT lift hips high so torso and thighs form horizontal line from shoulders to knees and shins vertical. Gluteus maximus red visible through black shorts."
+    },
+    "single-leg-dumbbell-rdl": {
+      "template": 2,
+      "direction": "Single-arm Single-leg Dumbbell Romanian Deadlift. Contralateral single leg dumbbell Romanian deadlift. Front three quarter view looking toward man's chest. Show single dumbbell and balancing leg clearly on OPPOSITE SIDES of the body. LEFT panel standing balanced on viewer's LEFT foot only, knee softly bent. Viewer-right hand holds one dumbbell, viewer-right foot raised just behind, viewer-left hand resting at waist. RIGHT panel hinge at hips, balanced on same viewer-left leg, viewer-right leg stretches back horizontally while arm on same right side reaches toward floor with dumbbell. Long neutral spine, shoulders level, hips square. Red hamstrings and gluteals on viewer-left planted leg through shorts."
+    },
+    "lying-leg-curl": {
+      "template": 3,
+      "direction": "Machine Lying Hamstring Curl. Prone lying leg curl machine. Rear-side three-quarter view, full body prone face down on slightly angled padded machine bench, hands gripping front handles, knees at pivot near edge, lever with horizontal roller snug against backs of both ankles. LEFT legs extended straight back. RIGHT bend both knees about 100 degrees, lifting ankle roller toward buttocks, thighs remain on bench. Highlight hamstrings on back of thighs RED only."
+    },
+    "machine-calf-raise": {
+      "template": 3,
+      "direction": "Machine Seated Calf Press. Seated horizontal machine calf press. Side view with visible calves. Seated on weight machine against an upright backrest, holding side handles. Both legs extended forward slightly below hip height, knees nearly straight throughout. Balls of feet on low edge of vertical sliding footplate, heels free. LEFT ankles flexed, toes pointing up, heels near plate. RIGHT toes pointed forward by extending ankles to push footplate away several inches, knees stay straight. Gastrocnemius and soleus red only."
+    },
+    "crunch": {
+      "template": 2,
+      "direction": "Crunch. Abdominal floor crunch. Front three-quarter side view slightly elevated, facing up, lying on back, feet planted, knees bent approx 90 degrees. Fingertips lightly beside ears with elbows open. LEFT head and shoulders down, torso flat. RIGHT curl rib cage toward pelvis lifting only head and shoulder blades a few inches, lower back and feet remain planted. Red rectus abdominis and paler red obliques."
+    },
+    "front-plank": {
+      "template": 2,
+      "direction": "Front Plank. Isometric FOREARM plank, side view from low angle slightly toward chest showing obliques. BOTH poses show identical rigid straight line shoulders through hips to heels, support on toes and flat horizontal forearms ONLY, elbows directly below shoulders, knees off floor. LEFT steady inhale with abdominal wall gently expanded, RIGHT exhale drawing abdomen in slightly with chin tucked a little lower, pelvis still aligned. Red rectus abdominis and obliques, subtle pale red deltoids. No flexing elbows or hip raise.Use support through toes and both forearms only, with legs fully straight, never kneeling."
+    },
+    "machine-crunch": {
+      "template": 3,
+      "direction": "Seated Machine Crunch. Seated ab crunch on selectorized machine. Three-quarter front-side view. Feet anchored on footrest, both hands gripping lever handles beside shoulders, hips fixed on seat. LEFT spine upright slightly reclined. RIGHT curl torso toward thighs bringing chest and lever handles forward and down, abdomen shortened, elbows near knees. Same machine, red rectus abdominis and obliques."
+    },
+    "barbell-bench-press": {
+      "template": 2,
+      "direction": "Barbell Bench Press. Flat barbell chest press, three-quarter front view from foot end of bench. Lie face up flat on weight bench. Feet planted flat. Grip barbell wider than shoulders. Two matched steel plates. LEFT lower bar above chest, elbows bent. RIGHT extend arms straight up holding bar over chest. Red pecs, pale red triceps. Blank head a smooth unbroken ellipse. No ears! Only bench and bar."
+    },
+    "incline-barbell-bench-press": {
+      "template": 2,
+      "direction": "Incline Barbell Bench Press. Incline barbell bench press. Three-quarter front view. Reclining with back supported on same padded incline weight bench raised 40 degrees from horizontal. Feet flat on ground. Grip straight barbell slightly wider than shoulders, one round weight plate each end. LEFT elbows bent, bar at upper chest just below collarbone. RIGHT arms extended vertically upwards above shoulders holding bar. Red upper pectorals with triceps and front deltoid lighter red."
+    },
+    "cable-crossover": {
+      "template": 3,
+      "direction": "Cable Crossover. Standing high cable crossover. Frontal view, standing centered between TWO narrow cable towers with high pulleys, holding one cable handle per hand, split stance and slight forward lean. LEFT arms spread wide at shoulder height with slight bend in elbows. RIGHT both hands brought together in front of lower chest with cable lines taut diagonally down from their own high pulleys. Each panel has its OWN complete station. Red pectoralis major muscles."
+    },
+    "pec-deck-fly": {
+      "template": 3,
+      "direction": "Pec Deck Fly. Seated pec deck fly machine. Front three-quarter view. Back against upright pad, feet on floor. TWO vertical handles attached to overhead pivoting lever arms. LEFT gripping handles out wide at shoulder level, arms nearly straight out to sides. RIGHT bring both hands and handles together in front of chest with slight bend in elbows. Arms remain at shoulder height throughout. Highlight pectoral muscles red."
+    },
+    "incline-push-up": {
+      "template": 2,
+      "direction": "Incline Push-up. Incline push-up, side three-quarter angle showing chest. HANDS on raised horizontal workout bench and toes on ground in BOTH panels. Body sloping up toward head, legs straight. LEFT arms extended pressing on bench. RIGHT elbows flexed, chest near bench edge while spine and legs aligned. Same bench position, palms and toes fixed. Pectoralis major red, lighter triceps and anterior deltoids."
+    },
+    "decline-push-up": {
+      "template": 2,
+      "direction": "Decline Push-up. Decline push-up. Low three-quarter side view showing chest. Both FEET on raised flat gym bench behind, both HANDS planted flat on FLOOR. LEFT arms extended supporting straight body. RIGHT lower chest to floor with elbows bent back about 90 degrees, body rigid, both feet stay on bench so heels higher than head. Upper pectoral muscles red with anterior deltoids and triceps light red."
+    },
+    "lat-pulldown": {
+      "template": 2,
+      "direction": "Lat Pulldown. Seated front lat pulldown. Rear three-quarter view. Two feet on floor, knees under pad. Both hands grasp one wide horizontal lat bar joined by a VERTICAL taut black cable at its center directly to uppermost overhead pulley wheel. Same identical cable path in both poses. LEFT arms stretched overhead, shoulder blades raised. RIGHT bar pulled down in FRONT of neck to collarbone as torso leans back a few degrees and elbows pull down. Bright red latissimus dorsi."
+    },
+    "seated-cable-row": {
+      "template": 3,
+      "direction": "Seated Cable Row. Seated cable row. Rear three-quarter side view showing back and cable. Seated on low padded bench facing low pulley, knees slightly bent and feet on footrests, chest tall. Both hands gripping ONE narrow V-handle attached to a straight taut cable at navel level. LEFT arms extended straight ahead. RIGHT pull handle to lower ribs, both elbows behind torso, shoulders retracted. Highlight latissimus dorsi and middle trapezius red."
+    },
+    "barbell-bent-over-row": {
+      "template": 2,
+      "direction": "Barbell Bent-over Row. Barbell bent-over row. Rear-side view. Feet planted hip width knees soft, back flat hinged forward 50 degrees from vertical in BOTH panels. Grip a SINGLE barbell overhand both hands just wider than shoulders, equal round weights at ends. LEFT elbows straight, bar hanging below shoulders near knees. RIGHT elbows pulled behind back and bar touching lower ribs, torso angle unchanged. Red lats and middle trapezius."
+    },
+    "straight-arm-pulldown": {
+      "template": 3,
+      "direction": "Straight-arm Cable Pulldown. Standing straight-arm cable pulldown. Three-quarter rear-side view showing back. Standing a step away from HIGH pulley tower, torso hinged slightly forward, both hands on one short straight bar attached at center to taut cable running upward to pulley. LEFT reach arms diagonally forward and up above shoulders. RIGHT sweep still STRAIGHT arms down until bar touches thighs, no elbow flexion. Red latissimus dorsi."
+    },
+    "chest-supported-dumbbell-row": {
+      "template": 2,
+      "direction": "Chest-supported Dumbbell Row. Chest-supported incline bench dumbbell row. Rear-side three-quarter view. Face DOWN on angled bench 35 degrees above horizontal, chest supported against incline pad, feet braced on floor behind, one dumbbell in each hand. LEFT both arms hang vertically down, palms facing inward. RIGHT elbows bend and pull up behind back with both dumbbells drawn to sides of rib cage. Latissimus dorsi and middle trapezius vivid red, pale red rear deltoids."
+    },
+    "seated-machine-row": {
+      "template": 3,
+      "direction": "Seated Machine Row. Seated horizontal lever machine row. Rear three-quarter side view. Seated facing machine, chest braced on small vertical pad, feet on platform. Hold two upright neutral grip handles on pivoting metal levers in front at lower chest height. LEFT arms reaching straight forward. RIGHT pull handles back to sides of ribs, elbows pass behind torso, squeeze shoulder blades. Same machine and torso angle. Red latissimus dorsi and middle trapezius."
+    },
+    "assisted-pull-up": {
+      "template": 2,
+      "direction": "Machine-assisted Pull-up. Assisted pull-up machine. Rear three-quarter view. Kneeling with both knees supported on moving counterweight knee pad, lower legs folded back. Both hands grip stationary wide overhead handles on sturdy machine frame. LEFT arms fully extended overhead, pad low. RIGHT elbows bend pulling body upward chin at handles, pad rises supporting knees throughout. Latissimus dorsi bright red and biceps pale red."
+    },
+    "back-extension": {
+      "template": 2,
+      "direction": "Back Extension. 45 degree back extension on a Roman chair, strict side view leaning to viewer right. Ankles hooked under back rollers, thighs supported by angled pad ending at hips, arms crossed on chest. LEFT aligned straight spine rising diagonally 45 degrees upwards in line with legs. RIGHT hinge deeply at hip so torso slopes DOWN to right, head well BELOW hips. Legs and chair stay fixed. Spinal erectors red, glutes and hamstrings pale red."
+    },
+    "conventional-deadlift": {
+      "template": 2,
+      "direction": "Conventional Barbell Deadlift. Conventional barbell deadlift. Strict side view slightly from FRONT showing chest. Feet hip width. One loaded barbell with two identical plates held with arms straight down just outside knees, bar always IN FRONT of legs. LEFT bent knees, hip hinge, neutral spine, plates on floor just in front of shins. RIGHT stand fully erect with bar against FRONT of thighs. Highlight hamstrings, glutes through shorts and back erectors in red."
+    },
+    "barbell-overhead-press": {
+      "template": 2,
+      "direction": "Standing Barbell Overhead Press. Barbell strict standing overhead press, front three-quarter view. Feet planted hip width, legs fully straight for both poses. Both hands grasp ONE straight barbell with matching small plates at each end, slightly wider than shoulder width. LEFT bar rested against collarbone in front, elbows bent slightly forward. RIGHT both arms extended vertically above head, bar overhead. Red deltoid muscles, triceps pale red."
+    },
+    "barbell-push-press": {
+      "template": 2,
+      "direction": "Barbell Push Press. Barbell push press. Three-quarter front-side view. Standing feet hip-width, hands grasp single straight barbell with identical plates. LEFT shallow dip with hips and knees visibly flexed about 30 degrees, torso upright, bar resting on front shoulders, elbows bent forward. RIGHT legs and hips straightened driving bar up to fully extended arms overhead. Highlight deltoids red, lighter red quadriceps and triceps. Front view exactly, smooth white oval replacing entire head, no ears."
+    },
+    "arnold-press": {
+      "template": 2,
+      "direction": "Seated Arnold Press. Seated Arnold press, front three-quarter view. Seated on upright workout bench back supported. LEFT two dumbbells close together IN FRONT of face at chin height, elbows pointing forward, palms facing himself. RIGHT both forearms rotated outward so palms face forward, arms extended vertically above head, dumbbells separated over each shoulder. Red deltoid muscles and pale red triceps."
+    },
+    "machine-shoulder-press": {
+      "template": 3,
+      "direction": "Machine Shoulder Press. Seated overhead shoulder press machine with two pivoting lever arms. Front three-quarter view, back against upright pad, feet planted, each hand firmly on its own horizontal machine handle. LEFT elbows bent roughly 90 degrees below wrists, handles at shoulder height. RIGHT extend arms overhead as levers swing up. Same machine. Red deltoids and light red triceps. No free weights."
+    },
+    "cable-lateral-raise": {
+      "template": 3,
+      "direction": "Single-arm Cable Lateral Raise. Standing one-arm cable lateral raise. Front view. Low cable column on viewer LEFT, single cable from pulley at ankle height passing in front of thighs to grip in hand on viewer RIGHT. Free hand on left rests on post. LEFT pose working arm relaxed down in front of hip. RIGHT pose same working arm lifts OUT TO SIDE to shoulder height, elbow nearly straight, cable taut. Red lateral deltoid of working arm."
+    },
+    "face-pull": {
+      "template": 2,
+      "direction": "Cable Face Pull. Face pull. Side view facing right. Vertical cable tower to right with ONE pulley exactly at eye level. Upright standing holding a two-ended black rope fixed to a horizontal taut cable. LEFT arms extended straight forward. RIGHT pull both rope ends to either side of forehead with elbows high and spread, hands stay in FRONT of head and thumbs aimed toward ears. NEVER let rope go behind head. Rear deltoids bright red and mid trapezius lighter red."
+    },
+    "bent-over-dumbbell-reverse-fly": {
+      "template": 2,
+      "direction": "Bent-over Dumbbell Reverse Fly. Bent-over two dumbbell reverse fly. Elevated rear view. Standing bent at hips with flat torso nearly horizontal, knees softly bent, one dumbbell in each hand. LEFT arms hang straight down beneath shoulders. RIGHT both arms raised wide out to sides in T position with only slight bend at elbows. Torso and legs absolutely fixed. Red posterior deltoid muscles, middle trapezius light red."
+    },
+    "reverse-pec-deck-fly": {
+      "template": 3,
+      "direction": "Reverse Pec Deck Fly. Reverse pec deck machine fly. Rear view. Sitting facing machine with chest on upright pad, arms gripping vertical handles connected by lever arms to overhead pivots. LEFT arms extended straight forward at shoulder height, hands close. RIGHT arms sweep wide apart to the sides to make a T, elbows slightly bent. Red rear deltoids, paler middle trapezius."
+    },
+    "pike-push-up": {
+      "template": 2,
+      "direction": "Pike Push-up. Bodyweight pike push-up. True side view. Hands and toes planted on same ground, hips high in the air forming an inverted V. LEFT elbows straight, torso diagonal, legs mostly straight. RIGHT bend elbows to about 90 degrees, upper body moves forward and down until crown of blank egg head just above ground ahead of hands, hips remain elevated. Red deltoids and pale red triceps. NO EQUIPMENT."
+    },
+    "barbell-curl": {
+      "template": 2,
+      "direction": "Barbell Curl. Standing barbell biceps curl. Three-quarter front view, feet hip width. Both hands grip one straight steel barbell with matching small plates, palms facing up, grip shoulder width. LEFT arms nearly straight, bar beside front of thighs. RIGHT bend both elbows curling bar to shoulders keeping upper arms vertical against torso. Biceps highlighted vivid red. No other equipment."
+    },
+    "incline-dumbbell-curl": {
+      "template": 2,
+      "direction": "Incline Dumbbell Curl. Incline dumbbell curl. Three-quarter side view. Sitting and reclining at 50 degrees against padded incline bench with angled support strut and seat. Feet planted. LEFT upper arms hang vertically just behind torso and weight in each hand, palms forward. RIGHT elbows stay fixed behind trunk as both forearms curl dumbbells up to shoulders. Red biceps brachii."
+    },
+    "cable-curl": {
+      "template": 3,
+      "direction": "Cable Biceps Curl. Standing straight bar cable curl. Side three-quarter view facing weight stack with single LOW pulley at base. Grip a single short horizontal bar underhand with both palms up. A SINGLE taut cable attaches at center of bar and goes down to low pulley. LEFT arms straight, bar near thighs. RIGHT flex both elbows curling bar to upper chest, elbows stay fixed beside ribs. Biceps red."
+    },
+    "concentration-curl": {
+      "template": 2,
+      "direction": "Dumbbell Concentration Curl. Seated single-arm concentration curl. Front three-quarter view. Sitting on short end of flat bench, knees wide apart, leaning forward. Working elbow always supported against INSIDE of same-side thigh. Other hand rests on other thigh. LEFT single dumbbell hangs between legs with working arm extended. RIGHT curl that same dumbbell up to shoulder, elbow still resting against inner thigh. Working biceps RED."
+    },
+    "cable-rope-hammer-curl": {
+      "template": 3,
+      "direction": "Cable Rope Hammer Curl. Rope hammer cable curl. Three-quarter front-side view facing low-pulley weight stack. Both hands grasp thick black rope ends in neutral thumbs-up grip. One cable runs taut from LOW pulley to central metal eye joining both rope ends. LEFT arms almost straight down, rope ends at thighs. RIGHT forearms curl rope ends to shoulders, elbows pinned to sides. Highlight biceps and brachialis red."
+    },
+    "close-grip-bench-press": {
+      "template": 2,
+      "direction": "Close-grip Barbell Bench Press. Close grip barbell bench press. Three-quarter side view, feet flat on floor, lying face up on flat weight bench with shoulder-width narrow grip on single barbell with matched plates. LEFT bar at lower chest with elbows tucked next to torso. RIGHT arms extended vertically over chest, same hand spacing. Show triceps in red, lighter red chest. No rack or spare weights."
+    },
+    "bench-dip": {
+      "template": 2,
+      "direction": "Bench Dip. Bodyweight bench dip. Side view, facing right. One horizontal flat bench BEHIND body, both hands press on front edge of bench beside hips with fingers forward. Legs stretched forward heels on floor. LEFT arms straight, pelvis suspended just off bench. RIGHT bend elbows backward to right angles lowering hips toward floor beside bench. Triceps RED, shoulders pale red. Only ONE bench, feet on floor."
+    },
+    "diamond-push-up": {
+      "template": 2,
+      "direction": "Diamond Push-up. Diamond push-up, low three-quarter view looking toward chest and hands. Two hands flat TOUCHING directly under middle of chest so index fingers and thumbs form a little diamond. LEFT high plank arms extended, toes anchored. RIGHT lower chest to hands by bending elbows tight beside body, torso still straight. Red triceps and pale red chest. No equipment."
+    },
+    "cable-overhead-triceps-extension": {
+      "template": 3,
+      "direction": "Cable Overhead Triceps Extension. Standing cable overhead rope triceps extension. Three-quarter side view, facing away from high cable pulley behind him. Split stance, neutral straight torso leaning slightly forward. Both hands grasp separate rope ends joined at a central clip to a single taut cable extending back to pulley behind athlete. LEFT elbows point forward upward, forearms bent, hands behind head. RIGHT both arms fully straightened forward overhead, upper arms remain fixed beside head. Red triceps."
+    },
+    "lying-dumbbell-triceps-extension": {
+      "template": 2,
+      "direction": "Lying Dumbbell Triceps Extension. Lying dumbbell triceps extension. Side three-quarter view lying supine on flat weight bench, both feet flat. Holding one dumbbell in each hand with neutral grip, palms inward. LEFT arms extended vertically over shoulders. RIGHT bend ONLY elbows, lowering dumbbells to either side of head, upper arms vertical, forearms nearly horizontal. Red triceps on back of upper arms. No rack."
+    },
+    "hanging-leg-raise": {
+      "template": 2,
+      "direction": "Hanging Leg Raise. Straight-leg hanging leg raise. Side three-quarter view, face toward right. Both hands firmly gripping straight horizontal overhead chin-up bar, arms stay extended overhead. LEFT body hangs straight down freely. RIGHT raise BOTH legs together straight forward until parallel to floor forming a clear L, knees straight, curl pelvis up slightly. Rectus abdominis RED."
+    },
+    "hanging-knee-raise": {
+      "template": 2,
+      "direction": "Hanging Knee Raise. Hanging knee raise. Three-quarter side view. Hanging from single high horizontal pull-up bar, overhand grip shoulder width. Both arms straight overhead in both frames. LEFT legs hanging down with knees soft. RIGHT curl pelvis forward raising BOTH knees, bent deeply, toward chest, thighs above horizontal, feet below knees. Red abdominals."
+    },
+    "lying-leg-raise": {
+      "template": 2,
+      "direction": "Lying Leg Raise. Supine straight leg raise ON FLOOR. Side view slightly above. Head toward left, face up, back flat, both hands beside hips, legs straight and together. LEFT legs hovering a few inches above floor. RIGHT raise both legs straight to vertical above hips, feet together, knees extended. Shoulders and head on ground. No bench, no equipment. Red rectus abdominis."
+    },
+    "bicycle-crunch": {
+      "template": 2,
+      "direction": "Bicycle Crunch. Cross-body bicycle crunch. Elevated view from feet looking towards abdomen, same camera, face up on floor in BOTH. Hands behind head, elbows open. LEFT knees bent at right angles shins hovering parallel to floor, shoulders resting low before beginning. RIGHT extend one leg straight out to hover over ground and bend other knee towards chest. Crunch and twist diagonally, rotating rib cage until OPPOSITE elbow meets bent knee in the middle of body, elbow visibly touching knee. Highlight abs and obliques red. No equipment."
+    },
+    "side-plank": {
+      "template": 2,
+      "direction": "Side Plank. Isometric forearm side plank. Front view showing chest, head to viewer left. Stacked feet at right and ONE forearm planted on ground, elbow directly under shoulder. Body sideways held in a straight diagonal through pelvis, hips lifted off floor, free hand on hip. Both poses are same correct side plank on SAME side. LEFT inhale. RIGHT small visible exhale with abdomen drawn inward, head tucked slightly, free elbow slightly further back. Show obliques RED, supporting deltoid pale red. No equipment."
+    },
+    "cable-crunch": {
+      "template": 3,
+      "direction": "Kneeling Cable Crunch. High cable kneeling crunch, side view facing cable tower. Kneeling on both knees, hips stay over heels, hands grip two ends of a black rope held either side of head. One taut cable runs upward from rope attachment to high pulley. LEFT torso slightly inclined forward with spine long, elbows bent. RIGHT curl spine deeply downward bringing elbows toward knees, hands remain beside temples. Red abdominals and obliques."
+    },
+    "kettlebell-russian-twist": {
+      "template": 2,
+      "direction": "Kettlebell Russian Twist. Kettlebell Russian twists. Front view. Seated on floor knees bent together, heels planted, torso reclined 30 degrees, holding ONE kettlebell by its handle with both hands. LEFT rotate shoulders and weight toward left side of picture near left hip, RIGHT rotate to other side near right hip. Feet and hips remain still. Red obliques and rectus abdominis. No other equipment."
+    },
+    "mountain-climber": {
+      "template": 2,
+      "direction": "Mountain climber. Three quarter side view of man with hands planted on floor to LEFT of image and toes to RIGHT, both elbows straight and hands firmly planted beneath shoulders. LEFT PANEL: starting high plank with BOTH legs COMPLETELY STRAIGHT together back to the toes, one long line from neck to heels. RIGHT PANEL: keep far leg fully extended and planted. Drive only the NEAR knee tightly under chest toward elbow, foot suspended. Same hands same torso level. Red abdominal muscles very distinct and visible in BOTH poses, pale red deltoids. No objects."
+    },
+    "barbell-back-squat": {
+      "template": 2,
+      "direction": "Barbell Back Squat. Barbell high-bar back squat, rear three-quarter view. One loaded barbell with complete circular matching plates at ends, resting across upper trapezius behind neck, hands gripping slightly outside shoulders. LEFT standing with feet shoulder width. RIGHT deep squat with thighs parallel to ground, knees out tracking toes, hips back, heels flat, spine neutral. Red quadriceps and glutes visible as muscle highlights over shorts. No rack."
+    },
+    "barbell-front-squat": {
+      "template": 2,
+      "direction": "Barbell Front Squat. Barbell front squat. Three-quarter front view. Single loaded barbell across FRONT of shoulders at clavicles held in clean rack position with elbows pointing high forward in both panels. LEFT stand tall. RIGHT drop into parallel squat, knees tracking outward, heels down, chest up. Red quadriceps, light red glutes. No rack."
+    },
+    "leg-press": {
+      "template": 3,
+      "direction": "Leg Press. 45 degree sled leg press. Side three-quarter view. Seated LOW with back firmly supported on reclined pad, hands on side handles. Feet shoulder-width apart braced against ONE large inclined footplate sliding on two parallel diagonal guide rails rising upward AWAY from athlete. LEFT legs nearly straight, platform high. RIGHT lower footplate closer to chest by bending both knees to about 90 degrees, knees slightly apart, hips remain on seat. Red quadriceps and gluteals. Frame, track and seat identical."
+    },
+    "leg-extension": {
+      "template": 2,
+      "direction": "Leg Extension. Seated leg extension machine. Three-quarter side view. Body firmly seated, back against upright pad. Sturdy gym machine with its metal pivot mounted directly on the NEAR side of body at the knee by a side support. Clearly show the SAME silver rigid lever arm between the knee pivot and NEAR end of ankle roller BOTH panels. LEFT knees bent 90 degrees, roller across FRONT of shins just above feet, visible silver lever arm goes VERTICALLY downwards along near shin to roller. RIGHT straighten both knees, shins horizontal lifting roller, silver lever arm now HORIZONTAL extending from same pivot along near side of leg to roller. Both hands on seat handles, quadriceps red. No extra rollers or pads."
+    },
+    "hack-squat": {
+      "template": 3,
+      "direction": "Machine Hack Squat. Sled hack squat machine. Side three-quarter view. Man standing on fixed inclined footplate facing OUT from machine, back on sliding angled upright pad with padded shoulder yokes, hands grasp handles on yokes. Two metal rails slant up behind his back about 45 degrees. LEFT standing legs almost straight. RIGHT flex knees to 90 degrees to slide backrest and shoulder yokes down the rails in squat, feet stay on platform. Red quads and lighter red glutes."
+    },
+    "kettlebell-goblet-squat": {
+      "template": 2,
+      "direction": "Kettlebell Goblet Squat. Kettlebell goblet squat. Front three-quarter view. Hold exactly ONE black kettlebell by both sides of arched handle just below chin with sphere hanging against chest throughout. LEFT standing feet a bit wider than shoulders, toes pointed slightly out. RIGHT lower hips to squat with thighs horizontal and elbows inside knees, heels on ground. Highlight quads and gluteal muscles red through shorts."
+    },
+    "reverse-lunge": {
+      "template": 2,
+      "direction": "Bodyweight Reverse Lunge. Reverse bodyweight lunge. Three-quarter side view facing left. Hands together at chest. LEFT stand upright with feet together. RIGHT step one leg BACKWARD, lower back knee to just above floor with heel raised, front knee bent to 90 degrees over flat foot. Torso tall. Red quads and glutes. No equipment."
+    },
+    "dumbbell-walking-lunge": {
+      "template": 2,
+      "direction": "Dumbbell Walking Lunge. Walking dumbbell lunge. Three-quarter side view. Striding forward, carry one dumbbell hanging from each straight arm at sides throughout. LEFT tall split stance mid step, front heel landing, rear heel raised. RIGHT bend both knees down into full forward lunge until front thigh parallel and back knee just off ground. Chest tall, arms straight. Red quadriceps and glutes."
+    },
+    "dumbbell-step-up": {
+      "template": 2,
+      "direction": "Dumbbell Step-up. Dumbbell step-up. Three-quarter side view facing left, one dumbbell hanging from each straight arm at sides. One sturdy flat knee-high exercise bench with horizontal pad on two steel legs with T bases. LEFT near foot entirely on top of bench with knee bent, far foot on ground. RIGHT rise onto bench, straighten near supporting leg and bring trailing foot onto same bench beside it, upright. Red quadriceps and glutes on lead leg."
+    },
+    "wall-sit": {
+      "template": 2,
+      "direction": "Wall Sit. Wall sit isometric hold. Strict side view. Back pressed against a single plain vertical pale gray wall indicated by thin vertical line. Feet planted forward hip width, knees bent exactly 90 degrees, shins vertical and thighs parallel to ground. Arms crossed over chest. LEFT hold and inhale chest expanded slightly. RIGHT same held squat, subtle exhale, relaxed shoulders slightly lowered and chin slightly dipped. No seat or other props. Red quadriceps."
+    },
+    "barbell-romanian-deadlift": {
+      "template": 2,
+      "direction": "Barbell Romanian Deadlift. Barbell Romanian deadlift. SIDE view slightly from FRONT, showing chest. Face viewer right. Feet hip width. Both hands grip a single straight bar slightly wider than hips, plates on ends. Arms perfectly straight, bar kept IN FRONT of legs. LEFT fully upright with bar gently touching FRONT of thighs. RIGHT hinge deeply with hips pushed back and flat neutral spine until torso near horizontal, slight bend in knees, bar touching upper shins directly in FRONT of knees. Highlight back of thigh hamstrings and gluteus maximus in red through shorts."
+    },
+    "dumbbell-romanian-deadlift": {
+      "template": 2,
+      "direction": "Dumbbell Romanian Deadlift. Dumbbell Romanian deadlift. Rear three-quarter side view. One dumbbell in EACH hand, straight arms. LEFT standing tall weights at front of thighs. RIGHT hinge at hips with flat spine torso nearly horizontal, soft knees, hips back, keep dumbbells close in front of shins just below knees. Highlight hamstrings and glutes through shorts red."
+    },
+    "seated-leg-curl": {
+      "template": 3,
+      "direction": "Machine Seated Leg Curl. Seated hamstring curl machine. Side view slightly from front. Back against angled seat, thighs secured under horizontal pad above knees. Padded horizontal roller rests against BACK of both lower legs above heels connected by lever arm to pivot at knee beside seat. LEFT legs straight ahead horizontal. RIGHT bend both knees down and back pulling roller under seat until shins vertical. Hamstrings on back of thighs red and calves pale red."
+    },
+    "good-morning": {
+      "template": 2,
+      "direction": "Barbell Good Morning. Barbell good morning. Rear three-quarter side view. Loaded straight bar with matching plates resting across upper back behind neck, both hands gripping outside shoulders, bar fixed across traps. LEFT stand tall, knees soft. RIGHT hinge forward at hips, torso nearly horizontal, flat back, hips back, legs almost straight, keep head aligned. Red hamstrings and glutes and light red spinal erectors. No rack."
+    },
+    "kettlebell-swing": {
+      "template": 2,
+      "direction": "Kettlebell Swing. Two-hand kettlebell swing. Side view facing right. Grip a single kettlebell by rounded handle with BOTH hands throughout. LEFT backswing, hip hinge with back neutral knees slightly bent and bell swinging between thighs behind knees. RIGHT stand straight hips extended, arms straight forward, kettlebell at chest height. Red glutes through shorts and red hamstrings."
+    },
+    "barbell-hip-thrust": {
+      "template": 2,
+      "direction": "Barbell Hip Thrust. Barbell hip thrust. Side view slightly from front, upper back braced on edge of a low padded flat bench, heels flat in front, knees bent. Hands steady ONE barbell with matching plates across hip creases. LEFT hips lowered just above floor with knees bent. RIGHT hips raised with bar, shoulders hips and knees forming horizontal line, shins vertical. Show red gluteus maximus through shorts and light red hamstrings."
+    },
+    "cable-pull-through": {
+      "template": 3,
+      "direction": "Cable Pull-through. Standing cable pull-through. Rear three-quarter side view, facing AWAY from low pulley stack, feet wide apart knees soft. SINGLE cable from low pulley behind passes BETWEEN legs to rope attachment held with both hands. LEFT hinge hips back torso inclined forward with spine neutral, rope drawn back between legs. RIGHT extend hips to stand tall pulling rope forward to upper thighs, elbows stay straight. Red glutes through shorts and red hamstrings."
+    },
+    "sumo-deadlift": {
+      "template": 2,
+      "direction": "Barbell Sumo Deadlift. Sumo barbell deadlift, front three-quarter view. Very wide stance with toes turned out, grip ONE barbell with BOTH arms straight down INSIDE knees, heavy matching plates. LEFT barbell on ground against shins, knees bent outward, hips low, chest upright. RIGHT stand tall lifting bar to thighs, knees and hips straight, stance stays wide. Red glutes through shorts and hamstrings, paler red quads."
+    },
+    "single-leg-glute-bridge": {
+      "template": 2,
+      "direction": "Single-leg Glute Bridge. Single-leg glute bridge. Side view. Supine on floor, arms on ground alongside torso, ONE foot flat with knee bent while other leg is extended straight diagonally upward in BOTH panels. LEFT pelvis rests on floor. RIGHT push through planted foot lifting pelvis until shoulders hips and supporting knee align, free leg remains straight, shoulders on floor. Red gluteus maximus highlighted through shorts on supporting side, hamstrings light red. No equipment."
+    },
+    "dumbbell-sumo-squat": {
+      "template": 2,
+      "direction": "Dumbbell Sumo Squat. Dumbbell sumo squat. Three-quarter front view. Stance very wide with toes turned out. Hold ONE vertical dumbbell by upper head using both hands together between thighs, arms straight downward. LEFT standing tall. RIGHT deep wide squat thighs parallel to floor, knees out, hips back, arms remain straight, dumbbell lowered near floor between legs. Red quadriceps and glutes through shorts."
+    },
+    "curtsy-lunge": {
+      "template": 2,
+      "direction": "Bodyweight Curtsy Lunge. Curtsy lunge seen directly from behind. Smooth blank white egg head with absolutely no features protruding from it, clean oval outline only, no ears. LEFT standing relaxed feet hip width, arms held together at chest. RIGHT curtsy deeply by crossing left leg behind the right leg, legs make a very clear X, left knee behind right calf, left toes touch ground to RIGHT of right foot. Supporting right knee bent deeply. Hands held together at chest throughout. Gluteus maximus and medius red through black shorts, thighs pale red. No equipment."
+    },
+    "standing-calf-raise": {
+      "template": 2,
+      "direction": "Bodyweight Standing Calf Raise. Bodyweight standing calf raise. Rear three-quarter view, full feet visible, arms relaxed at sides legs straight. LEFT heels resting flat on ground. RIGHT ankles fully plantarflexed so both heels raised high and weight on balls of feet, body a few inches higher. Knees straight throughout. Both gastrocnemius and soleus muscles red. NO equipment."
+    },
+    "single-leg-calf-raise": {
+      "template": 2,
+      "direction": "Single-leg Calf Raise. Single-leg standing calf raise. Rear three-quarter view, fingertips lightly brace against a single vertical upright for balance. Only one foot supports weight. Other knee bent, free foot lifted behind in both views. LEFT supporting heel down flat. RIGHT supporting heel fully elevated with weight on ball of foot, knee stays straight, body rises. Red gastrocnemius and soleus only on supporting leg."
+    },
+    "dumbbell-calf-raise": {
+      "template": 2,
+      "direction": "Dumbbell Standing Calf Raise. Standing dumbbell calf raise, rear three-quarter view. One dumbbell hanging from each straight arm by sides. Legs and torso fully straight, stance hip width. LEFT both heels rest on ground, RIGHT both heels raised as high as possible standing on balls of feet with weights still at sides. Both calves red."
+    },
+    "barbell-calf-raise": {
+      "template": 2,
+      "direction": "Barbell Standing Calf Raise. Standing barbell calf raise. Rear three-quarter view. Loaded barbell on upper back behind neck, both hands gripping just outside shoulders. LEFT feet flat on ground. RIGHT raise both heels high standing on balls of feet, knees and hips straight, body lifted a few inches. Both calves red. No rack."
+    },
+    "seated-calf-raise": {
+      "template": 3,
+      "direction": "Machine Seated Calf Raise. Seated calf raise machine. Three-quarter side view. Seated thighs horizontal, knees bent 90 degrees, forefeet on narrow raised step, heels free behind edge. Padded lever pressing down on lower thighs just above knees attached to solid machine pivot. Hands on lever handles. LEFT heels lowered below edge. RIGHT raise heels high, lifting knees and lever a few inches with toes fixed on step. Red calves only."
+    },
+    "standing-machine-calf-raise": {
+      "template": 3,
+      "direction": "Machine Standing Calf Raise. Standing calf raise machine, rear three-quarter view. Both shoulders beneath padded yokes attached to vertical sliding machine carriage, hands grasp handles. Balls of feet on narrow step with heels free behind edge, legs straight. LEFT heels lowered. RIGHT rise up on toes lifting heels high and shoulder pads up several inches. Red calves."
+    },
+    "assisted-chest-dip": {
+      "template": 2,
+      "direction": "Machine-assisted Chest Dip. Assisted chest dip, three-quarter front view. Seated support is a small counterbalanced moving KNEE PAD with both knees resting on it, shins trailing behind. Gripping a PAIR of stationary horizontal parallel bars on machine at either side of torso. Chest tilted forward slightly. LEFT arms supporting body straight down, elbows extended, hips at rail level, knee platform high. RIGHT elbows bent back 90 degrees lowering chest between rails as pad lowers beneath both knees. Pectoralis major red with triceps and anterior deltoids pale red."
+    },
+    "dumbbell-shrug": {
+      "template": 2,
+      "direction": "Dumbbell Shrug. Dumbbell shrug. Rear three-quarter view. Standing tall with one dumbbell hanging from each straight arm, hands just outside thighs, feet planted. LEFT shoulders depressed, neck visible. RIGHT both shoulders lifted high towards head so neck almost disappears as shoulders rise, arms stay straight, dumbbells slightly higher. Red upper trapezius muscles at both sides of neck and upper back."
+    },
+    "barbell-upright-row": {
+      "template": 2,
+      "direction": "Barbell Upright Row. Barbell upright row. Three-quarter front view. Standing holding ONE loaded straight barbell in overhand grip with hands a little narrower than shoulders. LEFT arms hanging down, bar against thighs. RIGHT raise elbows out wide to shoulder level with bar at mid chest and hands directly below elbows, bar near body. Red deltoids, lighter red upper trapezius and biceps."
+    },
+    "barbell-reverse-curl": {
+      "template": 2,
+      "direction": "Barbell Reverse Curl. Overhand reverse biceps curl. Three-quarter front-side view. Grip one straight barbell with matched small plates, BOTH palms DOWN throughout, back of hands visible. LEFT straight arms down, bar against thighs. RIGHT bend elbows curling bar toward chest with knuckles on top of barbell, elbows fixed at sides and upper arms vertical. Red brachioradialis, brachialis and biceps."
+    },
+    "dead-bug": {
+      "template": 2,
+      "direction": "Dead Bug. Dead bug. Three-quarter side view from slightly above. Lying face up on floor, head to left. LEFT both arms reach straight up vertically, both hips and knees bent 90 degrees thighs vertical shins horizontal. RIGHT lower near arm straight overhead towards ground behind head while extending opposite far leg straight forward to hover just above ground. Far arm stays vertical and near leg bent 90 degrees, head and back down. Red rectus abdominis and obliques. No equipment."
+    },
+    "machine-hip-abduction": {
+      "template": 3,
+      "direction": "Machine Seated Hip Abduction. Seated hip abduction machine. Front three-quarter view. Leaning against backrest, hands on side handles, knees bent 90 degrees with feet on footrests. Vertical padded blocks press against OUTSIDES of knees, attached to swiveling support arms underneath. LEFT knees close together. RIGHT both thighs spread out wide pressing pads apart, knees still bent. Highlight gluteus medius red visible through black shorts at outer upper hips."
+    },
+    "heel-taps": {
+      "template": 2,
+      "direction": "Alternating Heel Taps. Alternating heel taps, elevated view from overhead looking straight down at chest. On back, head at top and feet at bottom in both. Knees bent feet flat, shoulder blades slightly off floor, arms down beside torso reaching for heels. LEFT torso bent toward viewer's left as left-of-image hand taps same-side heel, other arm by torso not touching heel. RIGHT side bend the opposite direction, right-of-image hand taps same-side heel. Legs, hips, and feet stay fixed. Red obliques and rectus abdominis. No equipment."
+    },
+    "sit-up": {
+      "template": 2,
+      "direction": "Arms-crossed Sit-up. Arms crossed sit-up, three-quarter side view. Lying on back with feet planted flat and knees bent, arms folded across chest throughout. LEFT back and shoulders on floor. RIGHT sit up bringing entire curled torso up near thighs without moving arms or feet. Highlight rectus abdominis red. No equipment."
+    },
+    "dumbbell-pullover": {
+      "template": 2,
+      "direction": "Bench Dumbbell Pullover. Dumbbell pullover, side view from slightly above facing chest. Lying face up lengthwise on horizontal weight bench, feet planted on floor. Hold ONE dumbbell vertically with both hands cupping inside of its top plate. LEFT arms extended vertically over chest. RIGHT both arms reach backward over head, stopping almost horizontal, elbows slightly flexed, same weight held behind head. Pectoral muscles red with lighter red latissimus dorsi."
+    },
+    "dumbbell-zottman-curl": {
+      "template": 2,
+      "direction": "Dumbbell Zottman Curl. Zottman curl. Three-quarter front view, one dumbbell in EACH hand. Stand tall throughout upper arms vertical against ribs. LEFT both arms nearly straight down with palms facing FORWARD holding dumbbells in supinated grip. RIGHT both elbows fully flexed and dumbbells held by shoulders with hands rotated to pronated position ready to lower weights, palms DOWN and knuckles UP. Red biceps and brachioradialis."
+    },
+    "cable-glute-kickback": {
+      "template": 3,
+      "direction": "Standing Cable Glute Kickback. Cable glute kickback. Side view, athlete facing cable tower, hands holding upright for support, spine long leaning slightly forward. A single cable runs taut from LOW pulley to an ankle cuff around near leg. LEFT legs together, weight on far foot, near foot hovering. RIGHT extend same cuffed near leg BACKWARD behind hips, knee nearly straight, ankle cuff and cable following, torso angle fixed. Red gluteus maximus visible through shorts and lighter red hamstring on working side."
+    },
+    "reverse-crunch": {
+      "template": 2,
+      "direction": "Reverse Crunch. Reverse abdominal crunch. Three-quarter side view from above. Lying face up on floor, head shoulders and straight arms flat at sides in both poses. LEFT hips on floor both legs raised with thighs vertical, knees bent 90 degrees and shins parallel to ground. RIGHT curl pelvis toward chest to raise tailbone and buttocks slightly off ground, bringing bent knees towards ribs. Keep neck on floor. Rectus abdominis red. No equipment."
+    }
+  }
+}
