@@ -28,5 +28,11 @@
   "live": "lat-pulldown",
   "name": "Lat pulldown",
   "notes": "Pair OK. Frame, pulleys, seat, thigh pads and legs overlay exactly; bar pulled to chest, stack rose with a gap, cable follows. Head/torso lean slightly more than asked. Faint background speckle."
+ },
+ {
+  "slug": "arnold-press",
+  "live": "arnold-press",
+  "name": "Arnold press",
+  "notes": "Pair OK. Bench, legs, torso and head unchanged; arms pressed overhead, palms forward. Frame 1 figure is a bit small; faint background speckle in frame 1."
  }
 ]

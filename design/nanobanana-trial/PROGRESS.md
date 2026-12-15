@@ -4,11 +4,11 @@ Rules: one image at a time via `agy` in this folder; stop at the first 429 (quot
 
 Slug = exercise slug in public/anatomy (chest press machine uses file prefix `chest-press`; push-up uses `push-up`). Next priority: the ones in tools/pairs.json (leg-press, lat-pulldown), then the rest alphabetically.
 
-Status: 5 / 119 pairs done. Last run 2026-12-16: leg-press frame 2 and lat-pulldown pair done, no quota error. Next: add the next todo exercise (alphabetical) to tools/pairs.json after generating it.
+Status: 6 / 119 pairs done. Last run 2026-12-16: leg-press frame 2, lat-pulldown and arnold-press pairs done, no 429/503 hit. Next: assisted-chest-dip (add to tools/pairs.json after generating).
 
 | exercise | status |
 |---|---|
-| arnold-press | todo |
+| arnold-press | done |
 | assisted-chest-dip | todo |
 | assisted-pull-up | todo |
 | back-extension | todo |
