@@ -37,10 +37,18 @@ for id in ids:
     gif = Image.open(args.media_dir / Path(entry["gif"]).name)
     mode = (
         "RGBA"
-        if entry.get("artwork") in {"form-studio-v1", "imagegen-atlas-v1"}
+        if entry.get("artwork")
+        in {"form-studio-v1", "imagegen-atlas-v1", "imagegen-equipment-v2"}
         else "RGB"
     )
     atlas = Image.open(args.media_dir / Path(entry["atlas"]).name).convert(mode)
+    registered = entry.get("artwork") == "imagegen-equipment-v2"
+    if registered:
+        indexed = (
+            atlas.convert("RGB")
+            .quantize(method=Image.Quantize.MAXCOVERAGE)
+            .convert("RGB")
+        )
     poster = Image.open(args.media_dir / Path(entry["poster"]).name).convert(mode)
     assert (
         gif.n_frames == entry["frameCount"] == 2 and entry["playbackMode"] == "two-pose"
@@ -73,7 +81,9 @@ for id in ids:
             # Match the GIF's white background and 256-colour palette.
             background = Image.new("RGB", tile.size, "white")
             background.paste(tile, mask=tile.getchannel("A"))
-            if entry["artwork"] == "imagegen-atlas-v1":
+            if registered:
+                tile = indexed.crop((i * 720, 0, (i + 1) * 720, 720))
+            elif entry["artwork"] == "imagegen-atlas-v1":
                 tile = background.quantize(method=Image.Quantize.MAXCOVERAGE).convert(
                     "RGB"
                 )
@@ -85,6 +95,13 @@ for id in ids:
         frames.append(np.asarray(rgb, dtype=np.int16))
         hashes.append(hashlib.sha256(rgb.tobytes()).hexdigest())
         delays.append(gif.info["duration"])
+    if registered:
+        a, b = np.split(np.asarray(atlas), 2, axis=1)
+        still = np.all(a == b, axis=2)
+        assert np.array_equal(frames[0][still], frames[1][still]), (
+            id,
+            "palette flicker",
+        )
     assert delays == entry["durations"] and len(set(delays)) == 1, id
     changed = [
         int(np.count_nonzero(np.max(np.abs(a - b), axis=2) > 3))
