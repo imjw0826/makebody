@@ -1,0 +1,32 @@
+[
+ {
+  "slug": "chest-press",
+  "live": "machine-chest-press",
+  "name": "Chest press machine",
+  "notes": "Pair OK. Frame, seat, footplate, top pulley and lever pivot overlay exactly; stack rose; arm rotated about fixed pivot. Faint background speckle."
+ },
+ {
+  "slug": "push-up",
+  "live": "push-up",
+  "name": "Push-up",
+  "notes": "Pair OK. Hands and toes stay planted; body drops as a rigid line. Red muscle region is messy (blobby) in frame 2 and the figure is small. Faint background speckle."
+ },
+ {
+  "slug": "leg-extension",
+  "live": "leg-extension",
+  "name": "Leg extension",
+  "notes": "Pair OK. Frame 2 by edit: legs straight, shin pad rotated up about the fixed pivot, stack rose ~4 plates. Seat, backrest, torso, arms, shorts and quads unchanged."
+ },
+ {
+  "slug": "leg-press",
+  "live": "leg-press",
+  "name": "Leg press",
+  "notes": "Frame 1 only (503 capacity error on the frame-2 edit). Frame 1 caveat: legs look mid-range rather than a deep start, may need a redo of frame 1."
+ },
+ {
+  "slug": "lat-pulldown",
+  "live": "lat-pulldown",
+  "name": "Lat pulldown",
+  "notes": "Not generated yet."
+ }
+]
