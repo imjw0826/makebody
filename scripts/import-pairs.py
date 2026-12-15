@@ -14,6 +14,7 @@ REVIEW = ROOT / "design/review/contact.jpg"
 SIZE = 720
 MARGIN = 28
 VERSION = "imagegen-atlas-v1"
+REGISTERED = "imagegen-equipment-v2"
 
 # Horizontal corrections in output pixels for these specific illustrations.
 # Align the contact points (feet, pelvis, seat) when neither edge stays fixed.
@@ -104,7 +105,7 @@ def split(source):
     return frames
 
 
-def publish(entry, frames):
+def publish(entry, frames, registered=False):
     gif = ROOT / "public" / entry["gif"]
     atlas = Image.new("RGB", (2 * SIZE, SIZE), "white")
     for n, frame in enumerate(frames):
@@ -112,7 +113,11 @@ def publish(entry, frames):
     atlas.save(ROOT / "public" / entry["atlas"], lossless=True)
     frames[0].save(ROOT / "public" / entry["poster"], lossless=True)
     # Median cut can wash out a small red target among many shades of gray.
-    indexed = [f.quantize(method=Image.Quantize.MAXCOVERAGE) for f in frames]
+    if registered:
+        # A single palette prevents stationary steel and pads from flickering.
+        indexed = tiles(atlas.quantize(method=Image.Quantize.MAXCOVERAGE))
+    else:
+        indexed = [f.quantize(method=Image.Quantize.MAXCOVERAGE) for f in frames]
     indexed[0].save(
         gif,
         save_all=True,
@@ -122,8 +127,14 @@ def publish(entry, frames):
         disposal=2,
         optimize=False,
     )
-    entry["artwork"] = VERSION
+    entry["artwork"] = REGISTERED if registered else VERSION
     entry["mediaRevision"] = hashlib.sha256(gif.read_bytes()).hexdigest()[:16]
+
+
+def tiles(atlas):
+    if atlas.size != (2 * SIZE, SIZE):
+        raise ValueError(f"Expected a registered atlas, got {atlas.size}")
+    return [atlas.crop((x, 0, x + SIZE, SIZE)) for x in (0, SIZE)]
 
 
 def review(entries, output):
@@ -144,17 +155,32 @@ def review(entries, output):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument(
+    inputs = parser.add_mutually_exclusive_group()
+    inputs.add_argument(
         "--sources", type=Path, help="Directory of approved <id>.png pairs"
+    )
+    inputs.add_argument(
+        "--registered",
+        type=Path,
+        help="Already registered atlas directory from equipment/render.mjs",
     )
     parser.add_argument("--sheet", type=Path, default=REVIEW)
     parser.add_argument("ids", nargs="*", help="Only import these exercises")
     args = parser.parse_args()
     entries = json.loads(MANIFEST.read_text())
-    if args.sources:
+    if args.registered:
+        report = json.loads((args.registered / "report.json").read_text())
+        for row in report:
+            key = row["name"]
+            if args.ids and key not in args.ids:
+                continue
+            atlas = Image.open(args.registered / f"{row['number']}.png").convert("RGB")
+            publish(entries[key], tiles(atlas), registered=True)
+    elif args.sources:
         keys = args.ids or list(entries)
         for key in keys:
             publish(entries[key], split(args.sources / f"{key}.png"))
+    if args.sources or args.registered:
         MANIFEST.write_text(json.dumps(entries, ensure_ascii=False, indent=2) + "\n")
     review(entries, args.sheet)
 

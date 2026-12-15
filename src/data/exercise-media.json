@@ -46,8 +46,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "f3fc3f06d8b3a7f5",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "dd904792ddee4b0c",
     "playbackMode": "two-pose"
   },
   "incline-dumbbell-press": {
@@ -63,8 +63,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "c8d2b33a5e6b0b1d",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "88d4786e61c21afa",
     "playbackMode": "two-pose"
   },
   "dumbbell-fly": {
@@ -80,8 +80,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "8f2babd445625738",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "674c3747f2dd2557",
     "playbackMode": "two-pose"
   },
   "machine-chest-press": {
@@ -97,8 +97,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "90dd4726bbb9533a",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "977a4589161a2ed7",
     "playbackMode": "two-pose"
   },
   "one-arm-dumbbell-row": {
@@ -114,8 +114,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "82aa037f37beac09",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "c5d6635b63af2abd",
     "playbackMode": "two-pose"
   },
   "incline-reverse-fly": {
@@ -131,8 +131,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "fd38c393da6c3178",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "d098fddde38f5120",
     "playbackMode": "two-pose"
   },
   "machine-high-row": {
@@ -148,8 +148,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "d0648518cfa90511",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "dc84c217ff9cdaea",
     "playbackMode": "two-pose"
   },
   "chin-up": {
@@ -165,8 +165,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "92722412c8ab127d",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "43123b2bd2346b72",
     "playbackMode": "two-pose"
   },
   "pull-up": {
@@ -182,8 +182,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "92146e29be171870",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "5c7d124e18c14d1d",
     "playbackMode": "two-pose"
   },
   "dumbbell-front-raise": {
@@ -199,8 +199,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "fef71c06f77295da",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "8e008918fc434b26",
     "playbackMode": "two-pose"
   },
   "dumbbell-lateral-raise": {
@@ -216,8 +216,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "1d8b3dbf696c548d",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "ec5b73798e554dd5",
     "playbackMode": "two-pose"
   },
   "seated-dumbbell-press": {
@@ -233,8 +233,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "2efbcd026b1c7e86",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "a0d4beaa131596e4",
     "playbackMode": "two-pose"
   },
   "kettlebell-overhead-press": {
@@ -250,8 +250,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "f8ab9227ad4d926f",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "10444e83ab35156e",
     "playbackMode": "two-pose"
   },
   "hammer-curl": {
@@ -267,8 +267,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "54c9a8e0811e84f6",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "935e6b03a8373f68",
     "playbackMode": "two-pose"
   },
   "seated-dumbbell-curl": {
@@ -284,8 +284,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "f30b5a316da897a6",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "fc9bedda3306c555",
     "playbackMode": "two-pose"
   },
   "machine-biceps-curl": {
@@ -301,8 +301,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "8a504782345c893e",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "81c24eac6b537011",
     "playbackMode": "two-pose"
   },
   "lying-barbell-triceps-extension": {
@@ -318,8 +318,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "e6343e52b6c13b87",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "e7e4c97eada32492",
     "playbackMode": "two-pose"
   },
   "overhead-dumbbell-triceps-extension": {
@@ -335,8 +335,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "59742c44e7bbbe87",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "04f75a7325242950",
     "playbackMode": "two-pose"
   },
   "dumbbell-triceps-kickback": {
@@ -352,8 +352,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "09a27a7e225c2277",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "0596f5d0783107b0",
     "playbackMode": "two-pose"
   },
   "cable-triceps-pressdown": {
@@ -369,8 +369,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "2bbef46f15d24c68",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "52e463bd80cd0142",
     "playbackMode": "two-pose"
   },
   "machine-triceps-extension": {
@@ -386,8 +386,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "602de5c1041d3707",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "58083674cd0d8056",
     "playbackMode": "two-pose"
   },
   "bodyweight-squat": {
@@ -420,8 +420,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "6aa645a003a2c7a2",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "1699f9c1f6f7ecee",
     "playbackMode": "two-pose"
   },
   "dumbbell-goblet-squat": {
@@ -437,8 +437,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "83299573d2321544",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "55dfb5ba98692957",
     "playbackMode": "two-pose"
   },
   "forward-lunge": {
@@ -471,8 +471,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "18c788666880dbc7",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "0bb3ceb7e6fed5be",
     "playbackMode": "two-pose"
   },
   "bulgarian-split-squat": {
@@ -488,8 +488,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "930e910e65d5712c",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "da0d593db5c5393d",
     "playbackMode": "two-pose"
   },
   "dumbbell-lateral-lunge": {
@@ -505,8 +505,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "d46adf1b73093140",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "7931f016283f0771",
     "playbackMode": "two-pose"
   },
   "glute-bridge": {
@@ -539,8 +539,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "f15b2811e103f8e6",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "9c829b98c2efd61b",
     "playbackMode": "two-pose"
   },
   "single-leg-dumbbell-rdl": {
@@ -556,8 +556,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "db3cae64c5756b13",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "b2a5a2c97605efb4",
     "playbackMode": "two-pose"
   },
   "lying-leg-curl": {
@@ -573,8 +573,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "3e1e59cd85cc968c",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "1d7b9ad9f7dfffd5",
     "playbackMode": "two-pose"
   },
   "machine-calf-raise": {
@@ -590,8 +590,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "fc7f5e0d83548523",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "6e6086323e53bbbc",
     "playbackMode": "two-pose"
   },
   "crunch": {
@@ -641,8 +641,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "5803c1c74d2d60a5",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "7e05cfdd6b821a0f",
     "playbackMode": "two-pose"
   },
   "barbell-bench-press": {
@@ -658,8 +658,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "181522ef13cdf859",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "a88ef1d2933ef9b3",
     "playbackMode": "two-pose"
   },
   "incline-barbell-bench-press": {
@@ -675,8 +675,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "1b0adb6a6a052a18",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "898ec514471ba100",
     "playbackMode": "two-pose"
   },
   "cable-crossover": {
@@ -692,8 +692,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "d06775d406054610",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "1f20cd4eae9021fb",
     "playbackMode": "two-pose"
   },
   "pec-deck-fly": {
@@ -709,8 +709,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "ad7d4ff9a6767d1c",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "bfd9d2838efd4be3",
     "playbackMode": "two-pose"
   },
   "incline-push-up": {
@@ -726,8 +726,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "a398f03d5a017b0b",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "744d149676dff05d",
     "playbackMode": "two-pose"
   },
   "decline-push-up": {
@@ -743,8 +743,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "4023d5f2e816a11f",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "b1f700bd73dba43b",
     "playbackMode": "two-pose"
   },
   "lat-pulldown": {
@@ -760,8 +760,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "5df780e814428cb3",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "c7bd0ce038989b0a",
     "playbackMode": "two-pose"
   },
   "seated-cable-row": {
@@ -777,8 +777,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "c41b728dd41237e7",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "e315c1da2a413685",
     "playbackMode": "two-pose"
   },
   "barbell-bent-over-row": {
@@ -794,8 +794,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "54d5972690f53223",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "8be844e3a43c956c",
     "playbackMode": "two-pose"
   },
   "straight-arm-pulldown": {
@@ -811,8 +811,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "b46df1041b4d79e7",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "68c41b35255472aa",
     "playbackMode": "two-pose"
   },
   "chest-supported-dumbbell-row": {
@@ -828,8 +828,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "1c423741ebccc6fb",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "23fd25337dfff419",
     "playbackMode": "two-pose"
   },
   "seated-machine-row": {
@@ -845,8 +845,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "22c9ff5426699900",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "bf7c2216418a01b6",
     "playbackMode": "two-pose"
   },
   "assisted-pull-up": {
@@ -862,8 +862,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "5fbe340087ca2e70",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "5830a5442df902c7",
     "playbackMode": "two-pose"
   },
   "back-extension": {
@@ -879,8 +879,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "f0ada9562fd07694",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "155a627ad93dd051",
     "playbackMode": "two-pose"
   },
   "conventional-deadlift": {
@@ -896,8 +896,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "f43de1821d15cdb9",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "3cc0ebca9f36f1c1",
     "playbackMode": "two-pose"
   },
   "barbell-overhead-press": {
@@ -913,8 +913,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "580e814b91a4a52c",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "f27cd1d668726ba1",
     "playbackMode": "two-pose"
   },
   "barbell-push-press": {
@@ -930,8 +930,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "03376ae1bacee209",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "1fdeb6a62c76b5c4",
     "playbackMode": "two-pose"
   },
   "arnold-press": {
@@ -947,8 +947,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "e53e52691ec9e6d9",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "baf5f2cbfe430fac",
     "playbackMode": "two-pose"
   },
   "machine-shoulder-press": {
@@ -964,8 +964,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "02c2389a9fe7bece",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "44fe28ddefead009",
     "playbackMode": "two-pose"
   },
   "cable-lateral-raise": {
@@ -981,8 +981,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "5290afe9dbd8bdc0",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "f8453d412bc3a85f",
     "playbackMode": "two-pose"
   },
   "face-pull": {
@@ -998,8 +998,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "39fd4fe2d69f8f75",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "4d97364b28f122de",
     "playbackMode": "two-pose"
   },
   "bent-over-dumbbell-reverse-fly": {
@@ -1015,8 +1015,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "9f9ed5d236a5f49f",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "531f464a358c9d33",
     "playbackMode": "two-pose"
   },
   "reverse-pec-deck-fly": {
@@ -1032,8 +1032,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "c4de376c0b6225da",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "7c8c1e1fc50169de",
     "playbackMode": "two-pose"
   },
   "pike-push-up": {
@@ -1066,8 +1066,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "eac007046b467f09",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "6aff5dff171963cf",
     "playbackMode": "two-pose"
   },
   "incline-dumbbell-curl": {
@@ -1083,8 +1083,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "07ccaffcf2793eb4",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "dedae29312600ec0",
     "playbackMode": "two-pose"
   },
   "cable-curl": {
@@ -1100,8 +1100,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "4a5b7bc4b192d193",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "9fd83c44d5746b6f",
     "playbackMode": "two-pose"
   },
   "concentration-curl": {
@@ -1117,8 +1117,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "195f1bdb25afa90e",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "48c4588cce1fc2fb",
     "playbackMode": "two-pose"
   },
   "cable-rope-hammer-curl": {
@@ -1134,8 +1134,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "03582133f010e817",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "e3a562ff83cc2491",
     "playbackMode": "two-pose"
   },
   "close-grip-bench-press": {
@@ -1151,8 +1151,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "9c8ebeb121412e90",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "e3b2bea08b009507",
     "playbackMode": "two-pose"
   },
   "bench-dip": {
@@ -1168,8 +1168,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "d4d068077c769d68",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "b96d58facc45e1b9",
     "playbackMode": "two-pose"
   },
   "diamond-push-up": {
@@ -1202,8 +1202,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "89d1e731f09f5c5c",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "10cc1d30b97617ca",
     "playbackMode": "two-pose"
   },
   "lying-dumbbell-triceps-extension": {
@@ -1219,8 +1219,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "af276b65d57c664e",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "3a5c0e3592131bf0",
     "playbackMode": "two-pose"
   },
   "hanging-leg-raise": {
@@ -1236,8 +1236,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "2916884f3c6d0ead",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "0f6b7f9a2191cdb3",
     "playbackMode": "two-pose"
   },
   "hanging-knee-raise": {
@@ -1253,8 +1253,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "f61bfcbdfacd872a",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "2373606cb0fd75a1",
     "playbackMode": "two-pose"
   },
   "lying-leg-raise": {
@@ -1321,8 +1321,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "e9e6cb62b637173f",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "d8df95acccb97f62",
     "playbackMode": "two-pose"
   },
   "kettlebell-russian-twist": {
@@ -1338,8 +1338,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "53295623b3764f88",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "d055f8950b3ff0f2",
     "playbackMode": "two-pose"
   },
   "mountain-climber": {
@@ -1372,8 +1372,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "0bee24b21a0d5149",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "d24c1083b5552200",
     "playbackMode": "two-pose"
   },
   "barbell-front-squat": {
@@ -1389,8 +1389,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "eb2e3276c12606b4",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "01e6e29f83aa00c8",
     "playbackMode": "two-pose"
   },
   "leg-press": {
@@ -1406,8 +1406,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "e72e782c4cc7a932",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "54c8cdc74a509427",
     "playbackMode": "two-pose"
   },
   "leg-extension": {
@@ -1423,8 +1423,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "0432d670f2f897d3",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "9690761e3e10c5f9",
     "playbackMode": "two-pose"
   },
   "hack-squat": {
@@ -1440,8 +1440,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "bf43ad5f8c2430d6",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "c49ebd1aa322b285",
     "playbackMode": "two-pose"
   },
   "kettlebell-goblet-squat": {
@@ -1457,8 +1457,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "8b2e5e74f89b8c0a",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "2a300a5364e82ec5",
     "playbackMode": "two-pose"
   },
   "reverse-lunge": {
@@ -1491,8 +1491,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "cb1781059641e199",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "bc1d014b7acb258c",
     "playbackMode": "two-pose"
   },
   "dumbbell-step-up": {
@@ -1508,8 +1508,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "56cf7c12235dfe7c",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "25a50d77349dcc33",
     "playbackMode": "two-pose"
   },
   "wall-sit": {
@@ -1525,8 +1525,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "fef1da332b2ef7ab",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "754875f4ec7774a0",
     "playbackMode": "two-pose"
   },
   "barbell-romanian-deadlift": {
@@ -1542,8 +1542,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "7af5aa7d71248a81",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "1be58c5d4a1642a7",
     "playbackMode": "two-pose"
   },
   "dumbbell-romanian-deadlift": {
@@ -1559,8 +1559,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "edb1adecc173051a",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "b8e0d8c7f71feaf6",
     "playbackMode": "two-pose"
   },
   "seated-leg-curl": {
@@ -1576,8 +1576,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "27809fb32b7cae7e",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "6b6109f4853f967e",
     "playbackMode": "two-pose"
   },
   "good-morning": {
@@ -1593,8 +1593,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "353ac6cd1c428f96",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "4a178b3efca7370d",
     "playbackMode": "two-pose"
   },
   "kettlebell-swing": {
@@ -1610,8 +1610,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "1dc78f6af7fe586a",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "8f3936249c99bff1",
     "playbackMode": "two-pose"
   },
   "barbell-hip-thrust": {
@@ -1627,8 +1627,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "a69fb8f5e9735678",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "984bf84c2ad144cb",
     "playbackMode": "two-pose"
   },
   "cable-pull-through": {
@@ -1644,8 +1644,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "b9e19de6ade8fb09",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "31f3369d307901e0",
     "playbackMode": "two-pose"
   },
   "sumo-deadlift": {
@@ -1661,8 +1661,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "0b6ba5cbde82b0a7",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "b62b12c62ebdf10b",
     "playbackMode": "two-pose"
   },
   "single-leg-glute-bridge": {
@@ -1695,8 +1695,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "0c593302ac506585",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "dede75a9f6215c1f",
     "playbackMode": "two-pose"
   },
   "curtsy-lunge": {
@@ -1746,8 +1746,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "9160ee4b9ade5416",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "a3323f7504f36c7b",
     "playbackMode": "two-pose"
   },
   "dumbbell-calf-raise": {
@@ -1763,8 +1763,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "8c47322443718458",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "9427edf2345b5b07",
     "playbackMode": "two-pose"
   },
   "barbell-calf-raise": {
@@ -1780,8 +1780,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "4ad2297a5b2417ac",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "290a15d37ec6b134",
     "playbackMode": "two-pose"
   },
   "seated-calf-raise": {
@@ -1797,8 +1797,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "5ae518be89048409",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "5304b3b49d8f7a28",
     "playbackMode": "two-pose"
   },
   "standing-machine-calf-raise": {
@@ -1814,8 +1814,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "09ad5f3668c2c292",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "1c8762c0dc479ca7",
     "playbackMode": "two-pose"
   },
   "assisted-chest-dip": {
@@ -1831,8 +1831,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "b8381ec8e5863dbd",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "6e6bb641f578c987",
     "playbackMode": "two-pose"
   },
   "dumbbell-shrug": {
@@ -1848,8 +1848,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "247de2772fda8379",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "c71560aa58487963",
     "playbackMode": "two-pose"
   },
   "barbell-upright-row": {
@@ -1865,8 +1865,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "05de0c879bd80731",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "9acd412308416e07",
     "playbackMode": "two-pose"
   },
   "barbell-reverse-curl": {
@@ -1882,8 +1882,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "a9f698814db618c2",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "70b5a1655eb877b2",
     "playbackMode": "two-pose"
   },
   "dead-bug": {
@@ -1916,8 +1916,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "576ed5e85732b6cb",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "92ef69cb64997300",
     "playbackMode": "two-pose"
   },
   "heel-taps": {
@@ -1967,8 +1967,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "b576615fa0383470",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "68c4a556e148f053",
     "playbackMode": "two-pose"
   },
   "dumbbell-zottman-curl": {
@@ -1984,8 +1984,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "e4ddc1df8348a9fd",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "65e177d24cb423c0",
     "playbackMode": "two-pose"
   },
   "cable-glute-kickback": {
@@ -2001,8 +2001,8 @@
       900
     ],
     "kind": "illustrated-gif",
-    "artwork": "imagegen-atlas-v1",
-    "mediaRevision": "6f381c73880f2c99",
+    "artwork": "imagegen-equipment-v2",
+    "mediaRevision": "cd87c4089020a379",
     "playbackMode": "two-pose"
   },
   "reverse-crunch": {

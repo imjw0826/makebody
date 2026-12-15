@@ -1,0 +1,3094 @@
+[
+  {
+    "number": 3,
+    "name": "dumbbell-chest-press",
+    "fixed": [
+      [
+        90,
+        230,
+        328,
+        322
+      ]
+    ],
+    "translations": [
+      {
+        "box": [
+          141,
+          93,
+          158,
+          115
+        ],
+        "dx": 35,
+        "dy": -71
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "3abc6fd0c26143bec11277081f1b35826347aaf929ced48af397d6dc3284b0c9"
+  },
+  {
+    "number": 4,
+    "name": "incline-dumbbell-press",
+    "fixed": [
+      [
+        119,
+        247,
+        314,
+        307
+      ]
+    ],
+    "translations": [
+      {
+        "box": [
+          141,
+          98,
+          157,
+          117
+        ],
+        "dx": 33,
+        "dy": -74
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "c777d5939598dfb6dcc7bbb29fe06a1d1f6fe1a295fb0ceb6020d02f7237a178"
+  },
+  {
+    "number": 5,
+    "name": "dumbbell-fly",
+    "fixed": [
+      [
+        134,
+        219,
+        226,
+        341
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "255bc5c53963f3d8d8cfd2a103d9459667eafecbee29ac49172d9e124ddb2921"
+  },
+  {
+    "number": 6,
+    "name": "machine-chest-press",
+    "fixed": [
+      [
+        41,
+        25,
+        89,
+        89
+      ],
+      [
+        56,
+        305,
+        149,
+        320
+      ],
+      [
+        199,
+        291,
+        210,
+        300
+      ]
+    ],
+    "translations": [],
+    "arms": [
+      {
+        "pivot": [
+          303.45238095238096,
+          291
+        ],
+        "start": [
+          251,
+          130
+        ],
+        "end": [
+          314,
+          122
+        ]
+      },
+      {
+        "pivot": [
+          203.2469135802469,
+          295
+        ],
+        "start": [
+          140,
+          133
+        ],
+        "end": [
+          221,
+          122
+        ]
+      }
+    ],
+    "stacks": [
+      {
+        "lift": 41,
+        "top": 169,
+        "x": 72,
+        "right": 120,
+        "raisedFrame": 1
+      }
+    ],
+    "rgbSha256": "a6095624022de385b98f3bed1304c0067cd2d76694b6303bcc6ed7331c464f13"
+  },
+  {
+    "number": 7,
+    "name": "one-arm-dumbbell-row",
+    "fixed": [
+      [
+        41,
+        219,
+        77,
+        312
+      ],
+      [
+        226,
+        204,
+        332,
+        316
+      ]
+    ],
+    "translations": [
+      {
+        "box": [
+          95,
+          238,
+          104,
+          265
+        ],
+        "dx": 63,
+        "dy": -115
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "35b54ff2bcc6bc136530b46af1691ff7f80fd0eb47903ec3acd8025cf6d04caa"
+  },
+  {
+    "number": 8,
+    "name": "incline-reverse-fly",
+    "fixed": [
+      [
+        84,
+        245,
+        258,
+        294
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "179a8afdfa1ad91a90263575d7bfe403e935a7b3c67239f3ce71a26cb62e4684"
+  },
+  {
+    "number": 9,
+    "name": "machine-high-row",
+    "fixed": [
+      [
+        67,
+        250,
+        312,
+        340
+      ],
+      [
+        211,
+        115,
+        219,
+        151
+      ]
+    ],
+    "translations": [],
+    "arms": [
+      {
+        "pivot": [
+          209,
+          27
+        ],
+        "start": [
+          42,
+          62
+        ],
+        "end": [
+          85.92314219003904,
+          145.17820049242013
+        ]
+      }
+    ],
+    "stacks": [],
+    "rgbSha256": "548ab3134cdb0e7a0f2996cadd6f76436ec1658d8cfcce44e4b5182876f5ffbc"
+  },
+  {
+    "number": 10,
+    "name": "chin-up",
+    "fixed": [
+      [
+        71,
+        20,
+        121,
+        76
+      ],
+      [
+        238,
+        24,
+        287,
+        76
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "997095429fc90b1109351cdd1d3ff3f535025a4c61e7c12c6f5c0b3e79f3be6a"
+  },
+  {
+    "number": 11,
+    "name": "pull-up",
+    "fixed": [
+      [
+        52,
+        20,
+        107,
+        344
+      ],
+      [
+        261,
+        23,
+        309,
+        341
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "30266809fa462791a62b26de97c42b182322b05a299497e2e8ffa77fd9583d9f"
+  },
+  {
+    "number": 12,
+    "name": "dumbbell-front-raise",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          120,
+          193,
+          126,
+          199
+        ],
+        "dx": 55,
+        "dy": -97
+      },
+      {
+        "box": [
+          147,
+          188,
+          153,
+          194
+        ],
+        "dx": 55,
+        "dy": -97
+      },
+      {
+        "box": [
+          181,
+          183,
+          187,
+          189
+        ],
+        "dx": 64,
+        "dy": -95
+      },
+      {
+        "box": [
+          163,
+          187,
+          169,
+          193
+        ],
+        "dx": 63,
+        "dy": -95
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "02b269303457b5664bf1de63d3bf494a6f2657ca07ed688ec62c1f59eb5d30a8"
+  },
+  {
+    "number": 13,
+    "name": "dumbbell-lateral-raise",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          115,
+          190,
+          121,
+          196
+        ],
+        "dx": -80,
+        "dy": -105
+      },
+      {
+        "box": [
+          138,
+          193,
+          144,
+          199
+        ],
+        "dx": -80,
+        "dy": -105
+      },
+      {
+        "box": [
+          215,
+          193,
+          221,
+          199
+        ],
+        "dx": 79,
+        "dy": -105
+      },
+      {
+        "box": [
+          238,
+          190,
+          244,
+          196
+        ],
+        "dx": 79,
+        "dy": -105
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "67416c0af263ad5806d2b31065b5602a400929ed9279eac250ba11273b17d7b5"
+  },
+  {
+    "number": 14,
+    "name": "seated-dumbbell-press",
+    "fixed": [
+      [
+        125,
+        215,
+        230,
+        319
+      ]
+    ],
+    "translations": [
+      {
+        "box": [
+          92,
+          94,
+          101,
+          111
+        ],
+        "dx": 23,
+        "dy": -72
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "675a6e3f6a6f4130609627d4c46c1a2c011f4f6b27187da6742c0405e6cfe6e7"
+  },
+  {
+    "number": 15,
+    "name": "kettlebell-overhead-press",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          128,
+          112,
+          136,
+          124
+        ],
+        "dx": 3,
+        "dy": -76
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "f03dfa826077f01b534c0bb50cc32d4e1fc54271442aa7d199ba0a725b67833e"
+  },
+  {
+    "number": 16,
+    "name": "hammer-curl",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          127,
+          196,
+          133,
+          202
+        ],
+        "dx": 15,
+        "dy": -88
+      },
+      {
+        "box": [
+          227,
+          196,
+          233,
+          202
+        ],
+        "dx": -15,
+        "dy": -88
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "e95840d81d4c7d2de2cfa0268862ab57bbafb3c882e76643171e1652a810e2cb"
+  },
+  {
+    "number": 17,
+    "name": "seated-dumbbell-curl",
+    "fixed": [
+      [
+        75,
+        250,
+        231,
+        313
+      ]
+    ],
+    "translations": [
+      {
+        "box": [
+          93,
+          210,
+          108,
+          229
+        ],
+        "dx": 26,
+        "dy": -118
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "967403fff929e3a1d62fb9ee821e82fadc96c3845e3dbcd0fc7a1d8e6a061dc8"
+  },
+  {
+    "number": 18,
+    "name": "machine-biceps-curl",
+    "fixed": [
+      [
+        77,
+        122,
+        285,
+        309
+      ]
+    ],
+    "translations": [],
+    "arms": [
+      {
+        "pivot": [
+          86.4,
+          86
+        ],
+        "start": [
+          91,
+          33
+        ],
+        "end": [
+          131,
+          57
+        ]
+      },
+      {
+        "pivot": [
+          281.57894736842104,
+          87
+        ],
+        "start": [
+          243,
+          33
+        ],
+        "end": [
+          224,
+          54
+        ]
+      }
+    ],
+    "stacks": [],
+    "rgbSha256": "f07068361cdda55e3110c6fe6f341d7b954835427a691a31c1865aa448465030"
+  },
+  {
+    "number": 19,
+    "name": "lying-barbell-triceps-extension",
+    "fixed": [
+      [
+        28,
+        224,
+        330,
+        314
+      ]
+    ],
+    "translations": [
+      {
+        "box": [
+          165,
+          33,
+          181,
+          54
+        ],
+        "dx": 55,
+        "dy": 116
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "eb3de4732ef50500a357bd02552c99b72b542fbec05a71dc952968a1677e1d6f"
+  },
+  {
+    "number": 20,
+    "name": "overhead-dumbbell-triceps-extension",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          176,
+          19,
+          178,
+          21
+        ],
+        "dx": -16,
+        "dy": 48
+      },
+      {
+        "box": [
+          178,
+          50,
+          180,
+          52
+        ],
+        "dx": -16,
+        "dy": 48
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "819baaa30b71c155ae3fb26d3cfef60b1fb0280d7c7cfbe6ea76d07a2c2a159c"
+  },
+  {
+    "number": 21,
+    "name": "dumbbell-triceps-kickback",
+    "fixed": [
+      [
+        46,
+        226,
+        321,
+        329
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "c2bcc7a38d89a0780d910b85dba932035bc813302c273009c4c8782d854107f4"
+  },
+  {
+    "number": 22,
+    "name": "cable-triceps-pressdown",
+    "fixed": [
+      [
+        186,
+        14,
+        259,
+        43
+      ],
+      [
+        178,
+        303,
+        268,
+        347
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [
+      {
+        "lift": 29,
+        "top": 207,
+        "x": 205,
+        "right": 245,
+        "raisedFrame": 1
+      }
+    ],
+    "cable": {
+      "anchor": [
+        174,
+        46
+      ],
+      "start": [
+        157,
+        132
+      ],
+      "end": [
+        147,
+        189
+      ],
+      "ratio": 2
+    },
+    "rgbSha256": "34e5aa8c16ba2ea7b219dc72bb81c32cb8add826cdc21fbf3ecac9528bb63960"
+  },
+  {
+    "number": 23,
+    "name": "machine-triceps-extension",
+    "fixed": [
+      [
+        75,
+        152,
+        302,
+        325
+      ]
+    ],
+    "translations": [],
+    "arms": [
+      {
+        "pivot": [
+          95.43243243243244,
+          103
+        ],
+        "start": [
+          167,
+          60
+        ],
+        "end": [
+          130,
+          27
+        ]
+      },
+      {
+        "pivot": [
+          279.6470588235294,
+          106
+        ],
+        "start": [
+          231,
+          60
+        ],
+        "end": [
+          248,
+          47
+        ]
+      }
+    ],
+    "stacks": [],
+    "rgbSha256": "646e3cf0630e4952dcbe5b6b8c7bce274f024bc26b388a1369d6e693da37c974"
+  },
+  {
+    "number": 25,
+    "name": "dumbbell-front-squat",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          135,
+          64,
+          141,
+          70
+        ],
+        "dx": 6,
+        "dy": 88
+      },
+      {
+        "box": [
+          166,
+          67,
+          172,
+          73
+        ],
+        "dx": 7,
+        "dy": 87
+      },
+      {
+        "box": [
+          195,
+          65,
+          201,
+          71
+        ],
+        "dx": 6,
+        "dy": 87
+      },
+      {
+        "box": [
+          218,
+          67,
+          224,
+          73
+        ],
+        "dx": 6,
+        "dy": 87
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "051efa3d88c655fad4eb89df9c023f7ab97966922f36fdbcaabde5857033655c"
+  },
+  {
+    "number": 26,
+    "name": "dumbbell-goblet-squat",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          179,
+          114,
+          199,
+          123
+        ],
+        "dx": -2,
+        "dy": 87
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "dccf330c74b4978fcb9915d4a7e9844fd891794ed34dcba1b28f2f629b6d8a54"
+  },
+  {
+    "number": 28,
+    "name": "dumbbell-lunge",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          45,
+          194,
+          51,
+          200
+        ],
+        "dx": 92,
+        "dy": 57
+      },
+      {
+        "box": [
+          78,
+          195,
+          84,
+          201
+        ],
+        "dx": 92,
+        "dy": 57
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "959d452278ce0a2da362042c71863586a9fc1d4f5575c78e32a089aeca6c581f"
+  },
+  {
+    "number": 29,
+    "name": "bulgarian-split-squat",
+    "fixed": [
+      [
+        200,
+        271,
+        322,
+        345
+      ]
+    ],
+    "translations": [
+      {
+        "box": [
+          90,
+          115,
+          105,
+          124
+        ],
+        "dx": 1,
+        "dy": 55
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "03a323ed97ef60cc87d0c9f62e919034dd7f2aed9cc39e7822487a16969d536b"
+  },
+  {
+    "number": 30,
+    "name": "dumbbell-lateral-lunge",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          28,
+          200,
+          36,
+          208
+        ],
+        "dx": 164,
+        "dy": 91
+      },
+      {
+        "box": [
+          133,
+          200,
+          141,
+          208
+        ],
+        "dx": 161,
+        "dy": 89
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "3577c900b69d903c6ab8b638278bab50f285ba5cc3efadad7d64c8ef810871d1"
+  },
+  {
+    "number": 32,
+    "name": "dumbbell-hip-thrust",
+    "fixed": [
+      [
+        22,
+        226,
+        95,
+        300
+      ]
+    ],
+    "translations": [
+      {
+        "box": [
+          170,
+          221,
+          185,
+          233
+        ],
+        "dx": 2,
+        "dy": -64
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "0212140e6da569de2bffbd6baf52a43bf3fde1f515899455c58c25237e16462f"
+  },
+  {
+    "number": 33,
+    "name": "single-leg-dumbbell-rdl",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          81,
+          194,
+          87,
+          200
+        ],
+        "dx": 0,
+        "dy": 69
+      },
+      {
+        "box": [
+          101,
+          199,
+          107,
+          205
+        ],
+        "dx": 0,
+        "dy": 69
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "e6eb1361b1901eb13bed9931da08942649bddbbb89e09c857b38378c4173c438"
+  },
+  {
+    "number": 34,
+    "name": "lying-leg-curl",
+    "fixed": [
+      [
+        33,
+        16,
+        179,
+        64
+      ],
+      [
+        199,
+        246,
+        262,
+        311
+      ]
+    ],
+    "translations": [],
+    "arms": [
+      {
+        "pivot": [
+          83.20833333333333,
+          184
+        ],
+        "start": [
+          55,
+          255
+        ],
+        "end": [
+          91,
+          108
+        ]
+      }
+    ],
+    "stacks": [
+      {
+        "lift": 43,
+        "top": 123,
+        "x": 123,
+        "right": 155,
+        "raisedFrame": 1
+      }
+    ],
+    "rgbSha256": "3db5e53deef7bd706dcf0b1f66eb32772cb86bc94465b5c16f97f64c27766b0c"
+  },
+  {
+    "number": 35,
+    "name": "machine-calf-raise",
+    "fixed": [
+      [
+        47,
+        309,
+        297,
+        346
+      ],
+      [
+        305,
+        218,
+        319,
+        250
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "5556e94515171ff808bb109600a88358de02c2cd7d160fad41c279c11affe885"
+  },
+  {
+    "number": 38,
+    "name": "machine-crunch",
+    "fixed": [
+      [
+        104,
+        227,
+        311,
+        328
+      ],
+      [
+        294,
+        35,
+        320,
+        136
+      ]
+    ],
+    "translations": [],
+    "arms": [
+      {
+        "pivot": [
+          85.875,
+          181
+        ],
+        "start": [
+          49,
+          111
+        ],
+        "end": [
+          52,
+          109.5
+        ]
+      }
+    ],
+    "stacks": [
+      {
+        "lift": 32,
+        "top": 161,
+        "x": 249,
+        "right": 290,
+        "raisedFrame": 1
+      }
+    ],
+    "rgbSha256": "63a4d48a8fb39d0eb2bd3648e2896fceffebd09dda068236fdaa33b052826558"
+  },
+  {
+    "number": 39,
+    "name": "barbell-bench-press",
+    "fixed": [
+      [
+        76,
+        27,
+        92,
+        51
+      ],
+      [
+        275,
+        29,
+        285,
+        49
+      ],
+      [
+        82,
+        210,
+        279,
+        334
+      ]
+    ],
+    "translations": [
+      {
+        "box": [
+          46,
+          109,
+          65,
+          172
+        ],
+        "dx": 0,
+        "dy": -79
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "6e9326d310d7d5878200db3aff1e15c408ecddccc220f080ba021e6db19eb738"
+  },
+  {
+    "number": 40,
+    "name": "incline-barbell-bench-press",
+    "fixed": [
+      [
+        66,
+        181,
+        88,
+        216
+      ],
+      [
+        232,
+        221,
+        308,
+        311
+      ]
+    ],
+    "translations": [
+      {
+        "box": [
+          60,
+          107,
+          83,
+          158
+        ],
+        "dx": 3,
+        "dy": -82
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "73348b1095df8667dd05a6cf2945849f465edd96b6185f1c713206b4f60e83d0"
+  },
+  {
+    "number": 41,
+    "name": "cable-crossover",
+    "fixed": [
+      [
+        23,
+        21,
+        62,
+        61
+      ],
+      [
+        294,
+        21,
+        334,
+        60
+      ],
+      [
+        22,
+        281,
+        59,
+        307
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [
+      {
+        "lift": 46,
+        "top": 201,
+        "x": 38,
+        "right": 53,
+        "raisedFrame": 1
+      },
+      {
+        "lift": 46,
+        "top": 201,
+        "x": 307,
+        "right": 322,
+        "raisedFrame": 1
+      }
+    ],
+    "cable": {
+      "anchor": [
+        57,
+        63
+      ],
+      "start": [
+        73,
+        97
+      ],
+      "end": [
+        142,
+        161
+      ],
+      "ratio": 2
+    },
+    "rgbSha256": "c9b8a91dcc8a187a76a02efd29a15ba76c5d0bbba67e8c0b0264134999d5d9cf"
+  },
+  {
+    "number": 42,
+    "name": "pec-deck-fly",
+    "fixed": [
+      [
+        105,
+        16,
+        155,
+        78
+      ],
+      [
+        105,
+        187,
+        202,
+        271
+      ]
+    ],
+    "translations": [],
+    "arms": [
+      {
+        "pivot": [
+          109,
+          158,
+          0
+        ],
+        "start": [
+          53,
+          149,
+          39.749213828703596
+        ],
+        "end": [
+          178,
+          152,
+          0
+        ]
+      },
+      {
+        "pivot": [
+          243,
+          158,
+          0
+        ],
+        "start": [
+          308,
+          149,
+          0
+        ],
+        "end": [
+          204,
+          152,
+          52.43090691567332
+        ]
+      }
+    ],
+    "stacks": [],
+    "rgbSha256": "7f79f26988699deb371bfc27b016ad70e2c9f5dd5906bae420eb9fc4a9d94e84"
+  },
+  {
+    "number": 43,
+    "name": "incline-push-up",
+    "fixed": [
+      [
+        155,
+        220,
+        310,
+        344
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "56058e88c16f16aafcaf047bfae9cdca920cd240f72f7fbc150be42864ee4171"
+  },
+  {
+    "number": 44,
+    "name": "decline-push-up",
+    "fixed": [
+      [
+        21,
+        171,
+        110,
+        258
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "5474ab36c40da944da43b88d6288dd4ab07ed60539c40150d246eda5548db18c"
+  },
+  {
+    "number": 45,
+    "name": "lat-pulldown",
+    "fixed": [
+      [
+        93,
+        21,
+        190,
+        36
+      ],
+      [
+        96,
+        282,
+        203,
+        337
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [
+      {
+        "lift": 40,
+        "top": 217,
+        "x": 110,
+        "right": 140,
+        "raisedFrame": 1
+      }
+    ],
+    "cable": {
+      "anchor": [
+        191,
+        37
+      ],
+      "start": [
+        192,
+        65
+      ],
+      "end": [
+        194,
+        145
+      ],
+      "ratio": 2
+    },
+    "rgbSha256": "f8f6d126e8e34d78d00f5b8e5471f4e663c12b63e2fd5cac864583fd4d8facb0"
+  },
+  {
+    "number": 46,
+    "name": "seated-cable-row",
+    "fixed": [
+      [
+        275,
+        26,
+        338,
+        41
+      ],
+      [
+        20,
+        230,
+        258,
+        336
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [
+      {
+        "lift": 30,
+        "top": 143,
+        "x": 294,
+        "right": 326,
+        "raisedFrame": 1
+      }
+    ],
+    "cable": {
+      "anchor": [
+        262,
+        175
+      ],
+      "start": [
+        198,
+        170
+      ],
+      "end": [
+        138,
+        182
+      ],
+      "ratio": 2
+    },
+    "rgbSha256": "95fdc1c037d27dea95b7cc430f9a149b6961846882992bebddb8410def6e6666"
+  },
+  {
+    "number": 47,
+    "name": "barbell-bent-over-row",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          49,
+          198,
+          98,
+          245
+        ],
+        "dx": 0,
+        "dy": -78
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "ed32990509665536327280b9c0c39335ccf3b8ae984a1cd79bf3615fdb1c3918"
+  },
+  {
+    "number": 48,
+    "name": "straight-arm-pulldown",
+    "fixed": [
+      [
+        234,
+        14,
+        280,
+        30
+      ],
+      [
+        211,
+        284,
+        295,
+        334
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [
+      {
+        "lift": 37,
+        "top": 189,
+        "x": 248,
+        "right": 279,
+        "raisedFrame": 1
+      }
+    ],
+    "cable": {
+      "anchor": [
+        232,
+        31
+      ],
+      "start": [
+        199,
+        67
+      ],
+      "end": [
+        141,
+        204
+      ],
+      "ratio": 4
+    },
+    "rgbSha256": "ce51f6238537eeb39818d01fdd2640a9b8d2f2bfdf6a6639dea1aa742852f610"
+  },
+  {
+    "number": 49,
+    "name": "chest-supported-dumbbell-row",
+    "fixed": [
+      [
+        148,
+        251,
+        319,
+        309
+      ]
+    ],
+    "translations": [
+      {
+        "box": [
+          267,
+          221,
+          279,
+          238
+        ],
+        "dx": -17,
+        "dy": -71
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "dedef9053ee365ba7e9a5e7ec5c64a22bd8e61b197d22a5f58b2320ff99387cd"
+  },
+  {
+    "number": 50,
+    "name": "seated-machine-row",
+    "fixed": [
+      [
+        46,
+        255,
+        301,
+        339
+      ]
+    ],
+    "translations": [],
+    "arms": [
+      {
+        "pivot": [
+          198.76530612244898,
+          239
+        ],
+        "start": [
+          186,
+          145
+        ],
+        "end": [
+          137,
+          167
+        ]
+      },
+      {
+        "pivot": [
+          232.125,
+          247
+        ],
+        "start": [
+          243,
+          146
+        ],
+        "end": [
+          175,
+          163
+        ]
+      }
+    ],
+    "stacks": [],
+    "rgbSha256": "c47c1439cc39fb26899fd37fd91f3c5925593c414e86c74b7dad0384bc224020"
+  },
+  {
+    "number": 51,
+    "name": "assisted-pull-up",
+    "fixed": [
+      [
+        224,
+        101,
+        262,
+        172
+      ],
+      [
+        95,
+        315,
+        273,
+        344
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [
+      {
+        "lift": 32,
+        "top": 210,
+        "x": 221,
+        "right": 246,
+        "raisedFrame": 0
+      }
+    ],
+    "rgbSha256": "777539bb21801d789e16506f7730f273027840d7d490b6971df4ee775fb4d6bd"
+  },
+  {
+    "number": 52,
+    "name": "back-extension",
+    "fixed": [
+      [
+        39,
+        265,
+        266,
+        347
+      ],
+      [
+        108,
+        212,
+        154,
+        238
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "53df01ddeec0d25f2e080ec4280627daee6c710ed1c3df40706527b68c8df1b8"
+  },
+  {
+    "number": 53,
+    "name": "conventional-deadlift",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          76,
+          273,
+          126,
+          329
+        ],
+        "dx": 1,
+        "dy": -87
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "33c2b975f0fa6fba14534c5cd565f0074889c0c1610973e6fccc44fcca997512"
+  },
+  {
+    "number": 54,
+    "name": "barbell-overhead-press",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          87,
+          111,
+          100,
+          123
+        ],
+        "dx": 0,
+        "dy": -81
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "59ec69260b74e64d8bfc9ea5ea8ed537cb07597294192c67a87e7324b725bf57"
+  },
+  {
+    "number": 55,
+    "name": "barbell-push-press",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          69,
+          118,
+          101,
+          155
+        ],
+        "dx": 0,
+        "dy": -89
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "70d3c3605746272193d35d6224fb69dd7c89302d7be33b8b06cd6f850c8c5dba"
+  },
+  {
+    "number": 56,
+    "name": "arnold-press",
+    "fixed": [
+      [
+        134,
+        208,
+        261,
+        328
+      ]
+    ],
+    "translations": [
+      {
+        "box": [
+          146,
+          104,
+          156,
+          123
+        ],
+        "dx": -13,
+        "dy": -84
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "5b6ae47e5dd9dc0c01c6fb29367351801966be20d57420915dbe363482efc75d"
+  },
+  {
+    "number": 57,
+    "name": "machine-shoulder-press",
+    "fixed": [
+      [
+        66,
+        226,
+        222,
+        298
+      ],
+      [
+        70,
+        23,
+        117,
+        52
+      ]
+    ],
+    "translations": [],
+    "arms": [
+      {
+        "pivot": [
+          163.46153846153845,
+          81
+        ],
+        "start": [
+          120,
+          106
+        ],
+        "end": [
+          146,
+          34
+        ]
+      },
+      {
+        "pivot": [
+          235,
+          73
+        ],
+        "start": [
+          291,
+          106
+        ],
+        "end": [
+          287,
+          34
+        ]
+      }
+    ],
+    "stacks": [
+      {
+        "lift": 39,
+        "top": 180,
+        "x": 89,
+        "right": 130,
+        "raisedFrame": 1
+      }
+    ],
+    "rgbSha256": "e0a1411310c6eafe4461a34463a569bbbf45a8d12d5c37b23dff5fdb6a4eefa7"
+  },
+  {
+    "number": 58,
+    "name": "cable-lateral-raise",
+    "fixed": [
+      [
+        53,
+        15,
+        82,
+        44
+      ],
+      [
+        48,
+        284,
+        97,
+        346
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [
+      {
+        "lift": 36,
+        "top": 218,
+        "x": 64,
+        "right": 78,
+        "raisedFrame": 1
+      }
+    ],
+    "cable": {
+      "anchor": [
+        98,
+        268
+      ],
+      "start": [
+        171,
+        225
+      ],
+      "end": [
+        279,
+        130
+      ],
+      "ratio": 4
+    },
+    "rgbSha256": "c2a5651b71415037488cbfa88a2c9294296457d7c5e1d34c0a72cf865ef8a20d"
+  },
+  {
+    "number": 59,
+    "name": "face-pull",
+    "fixed": [
+      [
+        260,
+        25,
+        299,
+        86
+      ],
+      [
+        218,
+        313,
+        321,
+        347
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [
+      {
+        "lift": 47,
+        "top": 220,
+        "x": 275,
+        "right": 289,
+        "raisedFrame": 1
+      }
+    ],
+    "cable": {
+      "anchor": [
+        254,
+        77
+      ],
+      "start": [
+        210,
+        78
+      ],
+      "end": [
+        163,
+        69
+      ],
+      "ratio": 1
+    },
+    "rgbSha256": "39df484271e86e604c2be58bed93a44a75ea54fe8e83ac20b220ec6e6a017d9b"
+  },
+  {
+    "number": 60,
+    "name": "bent-over-dumbbell-reverse-fly",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          149,
+          225,
+          157,
+          233
+        ],
+        "dx": -122,
+        "dy": -129
+      },
+      {
+        "box": [
+          226,
+          230,
+          234,
+          238
+        ],
+        "dx": 93,
+        "dy": -107
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "814b0c602e8a864d3d229b9f5ef5afb4ff4bf0aa0622e291fe12c7f1e523b521"
+  },
+  {
+    "number": 61,
+    "name": "reverse-pec-deck-fly",
+    "fixed": [
+      [
+        138,
+        20,
+        220,
+        40
+      ],
+      [
+        116,
+        242,
+        237,
+        325
+      ]
+    ],
+    "translations": [],
+    "arms": [
+      {
+        "pivot": [
+          158,
+          54,
+          0
+        ],
+        "start": [
+          96,
+          54,
+          47.70744176750624
+        ],
+        "end": [
+          80,
+          48,
+          0
+        ]
+      },
+      {
+        "pivot": [
+          209,
+          54,
+          0
+        ],
+        "start": [
+          218,
+          54,
+          81.65782265037441
+        ],
+        "end": [
+          291,
+          59,
+          0
+        ]
+      }
+    ],
+    "stacks": [
+      {
+        "lift": 22,
+        "top": 193,
+        "x": 134,
+        "right": 168,
+        "raisedFrame": 1
+      }
+    ],
+    "rgbSha256": "cdb94ddc9837da1dc8609ebd072c1a6b5ec93dccb1e9561785f72e080f4476ae"
+  },
+  {
+    "number": 63,
+    "name": "barbell-curl",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          93,
+          185,
+          103,
+          197
+        ],
+        "dx": 0,
+        "dy": -111
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "e14b15cbc09a91db29a81ecb92ee4835a3fe3e9339b32d632646e1a011e3abed"
+  },
+  {
+    "number": 64,
+    "name": "incline-dumbbell-curl",
+    "fixed": [
+      [
+        144,
+        203,
+        262,
+        289
+      ]
+    ],
+    "translations": [
+      {
+        "box": [
+          66,
+          218,
+          83,
+          242
+        ],
+        "dx": 11,
+        "dy": -140
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "b86c48b508ad48bbe9e8a4c37c6ec5d4d8a37221b4de62f65c0d04af6607e860"
+  },
+  {
+    "number": 65,
+    "name": "cable-curl",
+    "fixed": [
+      [
+        190,
+        14,
+        268,
+        40
+      ],
+      [
+        193,
+        303,
+        282,
+        342
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [
+      {
+        "lift": 46,
+        "top": 198,
+        "x": 214,
+        "right": 255,
+        "raisedFrame": 1
+      }
+    ],
+    "cable": {
+      "anchor": [
+        170,
+        289
+      ],
+      "start": [
+        149,
+        218
+      ],
+      "end": [
+        146,
+        125
+      ],
+      "ratio": 2
+    },
+    "rgbSha256": "a3205d2a41f7a5e5459ee2590839b1b81eeda9041de28d3e1f070e1ce3a0b24d"
+  },
+  {
+    "number": 66,
+    "name": "concentration-curl",
+    "fixed": [
+      [
+        44,
+        233,
+        111,
+        305
+      ],
+      [
+        217,
+        219,
+        259,
+        304
+      ]
+    ],
+    "translations": [
+      {
+        "box": [
+          132,
+          263,
+          148,
+          284
+        ],
+        "dx": 35,
+        "dy": -162
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "1345eeb24380ff96bf65a0a2c7746df34d6064278c0284f220012a7bf429d939"
+  },
+  {
+    "number": 67,
+    "name": "cable-rope-hammer-curl",
+    "fixed": [
+      [
+        217,
+        20,
+        273,
+        42
+      ],
+      [
+        197,
+        299,
+        281,
+        339
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [
+      {
+        "lift": 37,
+        "top": 199,
+        "x": 238,
+        "right": 268,
+        "raisedFrame": 1
+      }
+    ],
+    "cable": {
+      "anchor": [
+        189,
+        284
+      ],
+      "start": [
+        158,
+        239
+      ],
+      "end": [
+        151,
+        161
+      ],
+      "ratio": 2
+    },
+    "rgbSha256": "03fceec0f4619fbe1fe10686bcdf89d57a7b14b022b4cf7ce07dbf6ca794c2e7"
+  },
+  {
+    "number": 68,
+    "name": "close-grip-bench-press",
+    "fixed": [
+      [
+        66,
+        234,
+        263,
+        321
+      ]
+    ],
+    "translations": [
+      {
+        "box": [
+          43,
+          113,
+          85,
+          174
+        ],
+        "dx": 2,
+        "dy": -88
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "c286848b7189ccaea497be7fdea657e63948ad1aeca1bfda8cfc26674b90c4c4"
+  },
+  {
+    "number": 69,
+    "name": "bench-dip",
+    "fixed": [
+      [
+        24,
+        231,
+        92,
+        334
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "fae674de78ee180f855b55c6fd5eb324b72e700210becbfd3915aa01fe01109e"
+  },
+  {
+    "number": 71,
+    "name": "cable-overhead-triceps-extension",
+    "fixed": [
+      [
+        237,
+        43,
+        291,
+        62
+      ],
+      [
+        234,
+        113,
+        251,
+        146
+      ],
+      [
+        207,
+        307,
+        312,
+        343
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [
+      {
+        "lift": 22,
+        "top": 225,
+        "x": 254,
+        "right": 286,
+        "raisedFrame": 1
+      }
+    ],
+    "cable": {
+      "anchor": [
+        232,
+        129
+      ],
+      "start": [
+        170,
+        105
+      ],
+      "end": [
+        142,
+        66
+      ],
+      "ratio": 2
+    },
+    "rgbSha256": "43592b9c20d5e05ae594841056cbb2f2b57f607566702919f6f3810fc1dfdba7"
+  },
+  {
+    "number": 72,
+    "name": "lying-dumbbell-triceps-extension",
+    "fixed": [
+      [
+        22,
+        231,
+        222,
+        324
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "d7cd602fcd0141444725f5c6f8593651b3f0c657c874adcc9e28a300551470fa"
+  },
+  {
+    "number": 73,
+    "name": "hanging-leg-raise",
+    "fixed": [
+      [
+        68,
+        19,
+        122,
+        343
+      ],
+      [
+        228,
+        56,
+        246,
+        149
+      ],
+      [
+        215,
+        206,
+        273,
+        333
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "100b71887e04e6eccdc774194b6d15ec37a76eceae205ea94c9a9a98058a4023"
+  },
+  {
+    "number": 74,
+    "name": "hanging-knee-raise",
+    "fixed": [
+      [
+        75,
+        10,
+        125,
+        341
+      ],
+      [
+        246,
+        41,
+        272,
+        335
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "49e11db91652f432e1c2f37e80c80ad7106ef6eac1176dd361f769457de5745d"
+  },
+  {
+    "number": 78,
+    "name": "cable-crunch",
+    "fixed": [
+      [
+        231,
+        17,
+        300,
+        41
+      ],
+      [
+        220,
+        298,
+        317,
+        342
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [
+      {
+        "lift": 31,
+        "top": 186,
+        "x": 260,
+        "right": 285,
+        "raisedFrame": 1
+      }
+    ],
+    "cable": {
+      "anchor": [
+        234,
+        45
+      ],
+      "start": [
+        207,
+        115
+      ],
+      "end": [
+        198,
+        178
+      ],
+      "ratio": 2
+    },
+    "rgbSha256": "9876f0a99697465fe370eea2f9fef61530efa3299e23f2938d86c10e79765113"
+  },
+  {
+    "number": 79,
+    "name": "kettlebell-russian-twist",
+    "fixed": [
+      [
+        21,
+        294,
+        80,
+        345
+      ],
+      [
+        280,
+        294,
+        339,
+        345
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "04708df16b00a2b37bc9b662db6a07a04dfd6bb4798cae22760f390c8d58314b"
+  },
+  {
+    "number": 81,
+    "name": "barbell-back-squat",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          46,
+          40,
+          109,
+          104
+        ],
+        "dx": 0,
+        "dy": 79
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "881a44d818c14224728aac8b8265f4ad6006a067bbe26a14cd6df699225daf54"
+  },
+  {
+    "number": 82,
+    "name": "barbell-front-squat",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          40,
+          52,
+          112,
+          102
+        ],
+        "dx": 0,
+        "dy": 84
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "2d785277cde9095f3d7481168c41be87900b818c82135cda3c9a1d8431601fc7"
+  },
+  {
+    "number": 83,
+    "name": "leg-press",
+    "fixed": [
+      [
+        55,
+        292,
+        302,
+        327
+      ],
+      [
+        303,
+        178,
+        319,
+        255
+      ]
+    ],
+    "translations": [
+      {
+        "box": [
+          277,
+          88,
+          310,
+          134
+        ],
+        "dx": -29,
+        "dy": 45
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "e10418f4ff4d124ee8c3b65d6da73e4d573d977e6596befaee345aa6d87ed9a0"
+  },
+  {
+    "number": 84,
+    "name": "leg-extension",
+    "fixed": [
+      [
+        120,
+        16,
+        212,
+        48
+      ],
+      [
+        215,
+        278,
+        314,
+        339
+      ]
+    ],
+    "translations": [],
+    "arms": [
+      {
+        "pivot": [
+          189,
+          215
+        ],
+        "start": [
+          189,
+          299
+        ],
+        "end": [
+          105,
+          215
+        ]
+      }
+    ],
+    "stacks": [
+      {
+        "lift": 48,
+        "top": 128,
+        "x": 146,
+        "right": 201,
+        "raisedFrame": 1
+      }
+    ],
+    "rgbSha256": "643b0c421e9a5007eb5620668c200959cc32a8f1dafec5a0b393639ce440b43b"
+  },
+  {
+    "number": 85,
+    "name": "hack-squat",
+    "fixed": [
+      [
+        28,
+        268,
+        327,
+        343
+      ],
+      [
+        310,
+        86,
+        326,
+        242
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "06e88cc490090671c6ac56913b39a66ec712a873eeea27945188408fa7d6fd30"
+  },
+  {
+    "number": 86,
+    "name": "kettlebell-goblet-squat",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          171,
+          90,
+          197,
+          110
+        ],
+        "dx": 1,
+        "dy": 93
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "6c1467a36673f000c4cc721d70e457666ab43aff2a2ccefaaad3614a68ffe28c"
+  },
+  {
+    "number": 88,
+    "name": "dumbbell-walking-lunge",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          104,
+          190,
+          115,
+          207
+        ],
+        "dx": 8,
+        "dy": 44
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "af67ba1ad3ef221dd2ae59cb1516569d225fab73be4f8948fdad7ccdd84257b9"
+  },
+  {
+    "number": 89,
+    "name": "dumbbell-step-up",
+    "fixed": [
+      [
+        107,
+        279,
+        214,
+        337
+      ]
+    ],
+    "translations": [
+      {
+        "box": [
+          220,
+          197,
+          232,
+          211
+        ],
+        "dx": -46,
+        "dy": -51
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "a41580a617f548f232bd88d7e99efa7e6392d06606d803768dcd5c1f5e2d59fe"
+  },
+  {
+    "number": 90,
+    "name": "wall-sit",
+    "fixed": [
+      [
+        98,
+        11,
+        102,
+        347
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "ff87663fc8e48019b61e0847a0e41ef4404552297fd862c31eed75558b06d5d1"
+  },
+  {
+    "number": 91,
+    "name": "barbell-romanian-deadlift",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          88,
+          181,
+          125,
+          226
+        ],
+        "dx": 0,
+        "dy": 63
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "4822b70871f9e02016851243154d10fad9318588e32e4887ee3604751602ffd8"
+  },
+  {
+    "number": 92,
+    "name": "dumbbell-romanian-deadlift",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          211,
+          192,
+          219,
+          200
+        ],
+        "dx": 5,
+        "dy": 62
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "2444420d454d38acfa99beca13b259863b55b188dfc6cff89bb7b56fa256744a"
+  },
+  {
+    "number": 93,
+    "name": "seated-leg-curl",
+    "fixed": [
+      [
+        148,
+        23,
+        227,
+        92
+      ],
+      [
+        230,
+        264,
+        305,
+        330
+      ]
+    ],
+    "translations": [],
+    "arms": [
+      {
+        "pivot": [
+          123.7265625,
+          204
+        ],
+        "start": [
+          66,
+          230
+        ],
+        "end": [
+          130,
+          267
+        ]
+      }
+    ],
+    "stacks": [
+      {
+        "lift": 36,
+        "top": 134,
+        "x": 167,
+        "right": 216,
+        "raisedFrame": 1
+      }
+    ],
+    "rgbSha256": "be8b556386de8ac4fd7504c9bc5da6bb96fa81b8760b108ee1a330f414c44685"
+  },
+  {
+    "number": 94,
+    "name": "good-morning",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          80,
+          44,
+          121,
+          90
+        ],
+        "dx": -20,
+        "dy": 54
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "2cba23ef785aa9d7fb9f956936e136b4c6b07bcd18d1b625caca31a5112e4b9e"
+  },
+  {
+    "number": 95,
+    "name": "kettlebell-swing",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          77,
+          244,
+          84,
+          253
+        ],
+        "dx": 170,
+        "dy": -157
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "384eb2571f1dac3357df3ce5f278b68170c667d81b4b7dc8f0762053810beae4"
+  },
+  {
+    "number": 96,
+    "name": "barbell-hip-thrust",
+    "fixed": [
+      [
+        22,
+        215,
+        90,
+        286
+      ]
+    ],
+    "translations": [
+      {
+        "box": [
+          125,
+          190,
+          167,
+          239
+        ],
+        "dx": 20,
+        "dy": -52
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "d960e7475bc19ce60b4989e7a71ee29d38325d195db4c6ad91173d1d004faf94"
+  },
+  {
+    "number": 97,
+    "name": "cable-pull-through",
+    "fixed": [
+      [
+        236,
+        20,
+        277,
+        55
+      ],
+      [
+        205,
+        281,
+        301,
+        312
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [
+      {
+        "lift": 32,
+        "top": 164,
+        "x": 249,
+        "right": 273,
+        "raisedFrame": 1
+      }
+    ],
+    "cable": {
+      "anchor": [
+        245,
+        247
+      ],
+      "start": [
+        217,
+        235
+      ],
+      "end": [
+        157,
+        212
+      ],
+      "ratio": 2
+    },
+    "rgbSha256": "f33bb702b1554f133fd6301c1cdb144307f7d0daba23631bba44bbea1d7de49b"
+  },
+  {
+    "number": 98,
+    "name": "sumo-deadlift",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          42,
+          262,
+          76,
+          320
+        ],
+        "dx": 0,
+        "dy": -92
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "44dd6763f0358512f21d81f171506bcb75327e5f89c0e945bbaeeb33acc62de4"
+  },
+  {
+    "number": 100,
+    "name": "dumbbell-sumo-squat",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          182,
+          244,
+          186,
+          248
+        ],
+        "dx": -2,
+        "dy": 69
+      },
+      {
+        "box": [
+          183,
+          203,
+          187,
+          207
+        ],
+        "dx": -2,
+        "dy": 69
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "851fff9d95c9a75f761ac0b1987633a7fc801dbb6f916f6ed0df51b0615ebe0e"
+  },
+  {
+    "number": 103,
+    "name": "single-leg-calf-raise",
+    "fixed": [
+      [
+        226,
+        12,
+        249,
+        66
+      ],
+      [
+        224,
+        106,
+        274,
+        324
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "27666829ea2d9500048cf87080ffd549d65d10df32328708c30c9297c3fc673d"
+  },
+  {
+    "number": 104,
+    "name": "dumbbell-calf-raise",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          124,
+          199,
+          132,
+          207
+        ],
+        "dx": 0,
+        "dy": -8
+      },
+      {
+        "box": [
+          206,
+          201,
+          214,
+          209
+        ],
+        "dx": 0,
+        "dy": -8
+      },
+      {
+        "box": [
+          231,
+          200,
+          237,
+          206
+        ],
+        "dx": 0,
+        "dy": -8
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "0fd0b0ac1be5a06ccaa1027b35bd1cf29f21392bc23054bf64511de285df1955"
+  },
+  {
+    "number": 105,
+    "name": "barbell-calf-raise",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          43,
+          46,
+          104,
+          99
+        ],
+        "dx": 0,
+        "dy": -4
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "18e1bbee42daa13fc88bf1ad7d9ba4fc00dc6c62d4bbe609caef1619a53490b4"
+  },
+  {
+    "number": 106,
+    "name": "seated-calf-raise",
+    "fixed": [
+      [
+        261,
+        224,
+        295,
+        261
+      ],
+      [
+        57,
+        317,
+        167,
+        338
+      ]
+    ],
+    "translations": [],
+    "arms": [
+      {
+        "pivot": [
+          253,
+          226
+        ],
+        "start": [
+          89,
+          245
+        ],
+        "end": [
+          90.11597210559272,
+          199.0594458688402
+        ]
+      }
+    ],
+    "stacks": [],
+    "rgbSha256": "387eb8a8529ae8b1ac63774fdc44ec94956438e3260db8ee9fe7ef8662ea41d4"
+  },
+  {
+    "number": 107,
+    "name": "standing-machine-calf-raise",
+    "fixed": [
+      [
+        119,
+        320,
+        240,
+        347
+      ],
+      [
+        229,
+        118,
+        245,
+        280
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "9d8822189b8cb6f8840dd8b563ddce886bbf6839e26ee82e8d0eb7cbe34d5a8b"
+  },
+  {
+    "number": 108,
+    "name": "assisted-chest-dip",
+    "fixed": [
+      [
+        99,
+        42,
+        138,
+        92
+      ],
+      [
+        85,
+        310,
+        249,
+        341
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [
+      {
+        "lift": 32,
+        "top": 223,
+        "x": 126,
+        "right": 159,
+        "raisedFrame": 1
+      }
+    ],
+    "rgbSha256": "85984350985c811954fd59fcc224005a2441ca22bf976145547955cc946730f6"
+  },
+  {
+    "number": 109,
+    "name": "dumbbell-shrug",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          141,
+          205,
+          149,
+          213
+        ],
+        "dx": -3,
+        "dy": -23
+      },
+      {
+        "box": [
+          232,
+          202,
+          240,
+          210
+        ],
+        "dx": 2,
+        "dy": -23
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "d5995c45c037c9b1e76a362bd6942b0a2547da8190994ca684609239e6d2f7ef"
+  },
+  {
+    "number": 110,
+    "name": "barbell-upright-row",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          64,
+          190,
+          101,
+          226
+        ],
+        "dx": 0,
+        "dy": -90
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "748c04f9e9554c17199ae881b32d82cfd87286d470e8fa7d9a9f5fb68b04f204"
+  },
+  {
+    "number": 111,
+    "name": "barbell-reverse-curl",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          104,
+          188,
+          114,
+          204
+        ],
+        "dx": 0,
+        "dy": -106
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "4bfe69fe303ae92d05cd655dafbf7a30769148aa47bf5fe253f697960ab725ad"
+  },
+  {
+    "number": 113,
+    "name": "machine-hip-abduction",
+    "fixed": [
+      [
+        56,
+        21,
+        136,
+        83
+      ],
+      [
+        48,
+        246,
+        80,
+        300
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [
+      {
+        "lift": 39,
+        "top": 176,
+        "x": 73,
+        "right": 118,
+        "raisedFrame": 1
+      }
+    ],
+    "rgbSha256": "53b885626ee02b29d9f7f75cc454cd3f64fd135f0c8d52576f200a07e1c18926"
+  },
+  {
+    "number": 116,
+    "name": "dumbbell-pullover",
+    "fixed": [
+      [
+        93,
+        223,
+        267,
+        331
+      ]
+    ],
+    "translations": [
+      {
+        "box": [
+          219,
+          97,
+          242,
+          108
+        ],
+        "dx": 93,
+        "dy": 109
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "1dcf6565009892f849bb070931300c3b7afeb4b0f6423cd10bb391d9dfe5b68e"
+  },
+  {
+    "number": 117,
+    "name": "dumbbell-zottman-curl",
+    "fixed": [],
+    "translations": [
+      {
+        "box": [
+          111,
+          191,
+          115,
+          195
+        ],
+        "dx": 4,
+        "dy": -114
+      },
+      {
+        "box": [
+          147,
+          192,
+          151,
+          196
+        ],
+        "dx": 4,
+        "dy": -114
+      },
+      {
+        "box": [
+          213,
+          192,
+          217,
+          196
+        ],
+        "dx": -6,
+        "dy": -114
+      },
+      {
+        "box": [
+          247,
+          192,
+          251,
+          196
+        ],
+        "dx": -6,
+        "dy": -114
+      }
+    ],
+    "arms": [],
+    "stacks": [],
+    "rgbSha256": "cb8e46b5d73f6c36ee5ed3581dc30ea0c9f7860ee388bdcefc8e1789ce1382a8"
+  },
+  {
+    "number": 118,
+    "name": "cable-glute-kickback",
+    "fixed": [
+      [
+        289,
+        23,
+        325,
+        65
+      ],
+      [
+        265,
+        302,
+        337,
+        340
+      ]
+    ],
+    "translations": [],
+    "arms": [],
+    "stacks": [
+      {
+        "lift": 28,
+        "top": 222,
+        "x": 306,
+        "right": 320,
+        "raisedFrame": 1
+      }
+    ],
+    "cable": {
+      "anchor": [
+        264,
+        293
+      ],
+      "start": [
+        161,
+        298
+      ],
+      "end": [
+        63,
+        211
+      ],
+      "ratio": 4
+    },
+    "rgbSha256": "8303a64b8d55ba8c6d4752b25b06fd6058ec5d1600dd92f42ccdc6f6c14a4640"
+  }
+]
