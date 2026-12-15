@@ -4,7 +4,7 @@ Rules: one image at a time via `agy` in this folder; stop at the first 429 (quot
 
 Slug = exercise slug in public/anatomy (chest press machine uses file prefix `chest-press`; push-up uses `push-up`). Next priority: the ones in tools/pairs.json (leg-press, lat-pulldown), then the rest alphabetically.
 
-Status: 3 / 119 pairs done. Quota ran out/503 on 2026-12-16.
+Status: 5 / 119 pairs done. Last run 2026-12-16: leg-press frame 2 and lat-pulldown pair done, no quota error. Next: add the next todo exercise (alphabetical) to tools/pairs.json after generating it.
 
 | exercise | status |
 |---|---|
@@ -86,9 +86,9 @@ Status: 3 / 119 pairs done. Quota ran out/503 on 2026-12-16.
 | kettlebell-russian-twist | todo |
 | kettlebell-swing | todo |
 | knee-push-up | todo |
-| lat-pulldown | todo |
+| lat-pulldown | done |
 | leg-extension | done |
-| leg-press | frame 1 done (leg-press_1.png); frame 2 edit hit 503 on 2026-12-16; retry the edit, or redo frame 1 if the start pose stays too extended |
+| leg-press | done (frame 1 start is mid-range, not deep) |
 | lying-barbell-triceps-extension | todo |
 | lying-dumbbell-triceps-extension | todo |
 | lying-leg-curl | todo |
