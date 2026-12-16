@@ -11,7 +11,7 @@ Status: 8 / 119 pairs done. Last run 2026-12-16: see git log.
 | arnold-press | done |
 | assisted-chest-dip | done |
 | assisted-pull-up | done |
-| back-extension | todo |
+| back-extension | todo (frame 1 attempt only, needs redo) |
 | barbell-back-squat | todo |
 | barbell-bench-press | todo |
 | barbell-bent-over-row | todo |
