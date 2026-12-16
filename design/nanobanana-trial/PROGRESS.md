@@ -4,7 +4,7 @@ Rules: one image at a time via `agy` in this folder; stop at the first 429 (quot
 
 Slug = exercise slug in public/anatomy (chest press machine uses file prefix `chest-press`; push-up uses `push-up`). Next priority: the ones in tools/pairs.json (leg-press, lat-pulldown), then the rest alphabetically.
 
-Status: 9 / 119 pairs done. Run 2026-12-16 (latest): back-extension done (frame 1 regenerated, frame 2 by edit). Next image attempt: barbell-back-squat frame 1 (stopped before reaching quota; resume with it).
+Status: 9 / 119 pairs done. Run 2026-12-16 (latest): back-extension done. barbell-back-squat frame 1 is good and saved; frame 2 (edit to parallel-depth squat, feet fixed) got 429 RESOURCE_EXHAUSTED, reset after ~133h30m (about 2026-12-22). Next: barbell-back-squat frame 2 by editing frame 1, then barbell-bench-press. Note: new figures can come out 864x1152 (not square); build.py squashes to square for thumbnails.
 
 | exercise | status |
 |---|---|
@@ -12,7 +12,7 @@ Status: 9 / 119 pairs done. Run 2026-12-16 (latest): back-extension done (frame 
 | assisted-chest-dip | done |
 | assisted-pull-up | done |
 | back-extension | done |
-| barbell-back-squat | todo |
+| barbell-back-squat | todo (frame 1 done, frame 2 pending) |
 | barbell-bench-press | todo |
 | barbell-bent-over-row | todo |
 | barbell-calf-raise | todo |
