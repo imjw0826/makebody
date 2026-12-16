@@ -4,14 +4,14 @@ Rules: one image at a time via `agy` in this folder; stop at the first 429 (quot
 
 Slug = exercise slug in public/anatomy (chest press machine uses file prefix `chest-press`; push-up uses `push-up`). Next priority: the ones in tools/pairs.json (leg-press, lat-pulldown), then the rest alphabetically.
 
-Status: 8 / 119 pairs done. Run 2026-12-16 (later): back-extension frame 1 retry got 429 immediately ("reset after 0s"), nothing generated. Last run 2026-12-16: assisted-chest-dip and assisted-pull-up done; hit quota (RESOURCE_EXHAUSTED, ~4h42m reset) on back-extension frame 1. Next: back-extension (frame 1 saved but weak: thigh tinted red, torso too level, speckle; regenerate it first, then frame 2).
+Status: 9 / 119 pairs done. Run 2026-12-16 (latest): back-extension done (frame 1 regenerated, frame 2 by edit). Next image attempt: barbell-back-squat frame 1 (stopped before reaching quota; resume with it).
 
 | exercise | status |
 |---|---|
 | arnold-press | done |
 | assisted-chest-dip | done |
 | assisted-pull-up | done |
-| back-extension | todo (frame 1 attempt only, needs redo) |
+| back-extension | done |
 | barbell-back-squat | todo |
 | barbell-bench-press | todo |
 | barbell-bent-over-row | todo |
