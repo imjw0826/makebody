@@ -4,13 +4,13 @@ Rules: one image at a time via `agy` in this folder; stop at the first 429 (quot
 
 Slug = exercise slug in public/anatomy (chest press machine uses file prefix `chest-press`; push-up uses `push-up`). Next priority: the ones in tools/pairs.json (leg-press, lat-pulldown), then the rest alphabetically.
 
-Status: 7 / 119 pairs done. Last run 2026-12-16: see git log.
+Status: 8 / 119 pairs done. Last run 2026-12-16: see git log.
 
 | exercise | status |
 |---|---|
 | arnold-press | done |
 | assisted-chest-dip | done |
-| assisted-pull-up | todo |
+| assisted-pull-up | done |
 | back-extension | todo |
 | barbell-back-squat | todo |
 | barbell-bench-press | todo |

@@ -40,5 +40,11 @@
   "live": "assisted-chest-dip",
   "name": "Assisted chest dip",
   "notes": "Pair OK. Tower, pulleys, handles, foot steps and base overlay exactly; body lowered with elbows bent, kneeling pad slid down, stack plates raised with a gap. Pad slightly overlaps the front foot step."
+ },
+ {
+  "slug": "assisted-pull-up",
+  "live": "assisted-pull-up",
+  "name": "Assisted pull-up",
+  "notes": "Pair OK. Tower, top handles, pulleys, foot steps and base overlay exactly; body pulled up with elbows bent, chin at handles, kneeling pad rose with him. Stack change is subtle. Legs dangle a little unnaturally behind."
  }
 ]
