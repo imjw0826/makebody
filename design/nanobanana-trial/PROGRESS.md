@@ -4,7 +4,7 @@ Rules: one image at a time via `agy` in this folder; stop at the first 429 (quot
 
 Slug = exercise slug in public/anatomy (chest press machine uses file prefix `chest-press`; push-up uses `push-up`). Next priority: the ones in tools/pairs.json (leg-press, lat-pulldown), then the rest alphabetically.
 
-Status: 9 / 119 pairs done. Run 2026-12-16 (latest): back-extension done. barbell-back-squat frame 1 is good and saved; frame 2 (edit to parallel-depth squat, feet fixed) got 429 RESOURCE_EXHAUSTED, reset after ~133h30m (about 2026-12-22). Next: barbell-back-squat frame 2 by editing frame 1, then barbell-bench-press. Note: new figures can come out 864x1152 (not square); build.py squashes to square for thumbnails.
+Status: 14 / 119 pairs done. Run 2026-12-22 (latest): barbell-back-squat, barbell-bench-press, barbell-bent-over-row, barbell-calf-raise, barbell-curl done (11 image calls, 10 succeeded). barbell-front-squat frame 1 is good and saved (crossed-arm front rack); frame 2 got 503 UNAVAILABLE (no capacity, no reset time; not a quota 429). Next: barbell-front-squat frame 2 by editing frame 1 (parallel-depth squat, feet fixed, arms and bar unchanged, just lower), then barbell-hip-thrust. For barbell-overhead-press, `barbell-overhead-press_base.png` already has the right start pose and grip: edit it into frame 1 by making the quads grayscale and the deltoids and triceps red. Note: new figures can come out 864x1152 (not square); build.py squashes to square for thumbnails.
 
 | exercise | status |
 |---|---|
@@ -17,9 +17,9 @@ Status: 9 / 119 pairs done. Run 2026-12-16 (latest): back-extension done. barbel
 | barbell-bent-over-row | done |
 | barbell-calf-raise | done (frame 2 body rise corrected locally; flat-heel start) |
 | barbell-curl | done |
-| barbell-front-squat | todo |
+| barbell-front-squat | todo (frame 1 done, frame 2 pending) |
 | barbell-hip-thrust | todo |
-| barbell-overhead-press | todo |
+| barbell-overhead-press | todo (base pose saved) |
 | barbell-push-press | todo |
 | barbell-reverse-curl | todo |
 | barbell-romanian-deadlift | todo |
