@@ -12,7 +12,7 @@ Status: 9 / 119 pairs done. Run 2026-12-16 (latest): back-extension done. barbel
 | assisted-chest-dip | done |
 | assisted-pull-up | done |
 | back-extension | done |
-| barbell-back-squat | todo (frame 1 done, frame 2 pending) |
+| barbell-back-squat | done (thighs slightly above parallel) |
 | barbell-bench-press | todo |
 | barbell-bent-over-row | todo |
 | barbell-calf-raise | todo |
