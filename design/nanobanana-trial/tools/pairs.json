@@ -88,5 +88,11 @@
   "live": "barbell-front-squat",
   "name": "Barbell front squat",
   "notes": "Pair OK. Frame 2 by edit: hips down to about parallel, feet planted, crossed-arm rack unchanged. Minor: the barbell is drawn about 5% smaller in frame 2."
+ },
+ {
+  "slug": "barbell-hip-thrust",
+  "live": "barbell-hip-thrust",
+  "name": "Barbell hip thrust",
+  "notes": "Pair OK. Frame 1 redrawn from the live pose; frame 2 by edit: hips and bar driven up, thighs level. Bench and both feet overlay exactly. Minor: the head stays upright, so the torso is slightly inclined rather than fully horizontal at the top."
  }
 ]
