@@ -82,5 +82,11 @@
   "live": "barbell-curl",
   "name": "Barbell curl",
   "notes": "Pair OK. Frame 2 by edit: bar curled to the upper chest, elbows stay at the sides; head, torso, shorts, legs and feet unchanged. Minor: the bar tilts slightly differently between frames."
+ },
+ {
+  "slug": "barbell-front-squat",
+  "live": "barbell-front-squat",
+  "name": "Barbell front squat",
+  "notes": "Pair OK. Frame 2 by edit: hips down to about parallel, feet planted, crossed-arm rack unchanged. Minor: the barbell is drawn about 5% smaller in frame 2."
  }
 ]
