@@ -70,5 +70,11 @@
   "live": "barbell-bent-over-row",
   "name": "Barbell bent-over row",
   "notes": "Pair OK. Frame 2 by edit: bar rowed to the lower abdomen, elbows bent behind the torso; head, torso, legs, feet and shorts unchanged. Minor: red covers most of the deltoid, not only the rear head, and the plates shift slightly left as the bar rises."
+ },
+ {
+  "slug": "barbell-calf-raise",
+  "live": "barbell-calf-raise",
+  "name": "Barbell calf raise",
+  "notes": "Pair OK. Heels lift, body and bar rise together, block unchanged. The model did not raise the body, so frame 2 was corrected locally: everything above the calves shifted up 26px and the shins stretched to match frame 1 length. Caveat: frame 1 starts with heels flat on the block, not hanging off the edge; red covers the gastrocnemius only."
  }
 ]

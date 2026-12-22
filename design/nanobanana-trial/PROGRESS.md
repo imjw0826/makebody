@@ -15,7 +15,7 @@ Status: 9 / 119 pairs done. Run 2026-12-16 (latest): back-extension done. barbel
 | barbell-back-squat | done (thighs slightly above parallel) |
 | barbell-bench-press | done |
 | barbell-bent-over-row | done |
-| barbell-calf-raise | todo |
+| barbell-calf-raise | done (frame 2 body rise corrected locally; flat-heel start) |
 | barbell-curl | todo |
 | barbell-front-squat | todo |
 | barbell-hip-thrust | todo |
