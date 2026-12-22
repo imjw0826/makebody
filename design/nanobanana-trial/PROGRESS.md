@@ -4,7 +4,9 @@ Rules: one image at a time via `agy` in this folder; stop at the first 429 (quot
 
 Slug = exercise slug in public/anatomy (chest press machine uses file prefix `chest-press`; push-up uses `push-up`). Next priority: the ones in tools/pairs.json (leg-press, lat-pulldown), then the rest alphabetically.
 
-Status: 18 / 119 pairs done. Run 2026-12-22 (latest): barbell-back-squat, barbell-bench-press, barbell-bent-over-row, barbell-calf-raise, barbell-curl done (13 image calls, 12 succeeded). barbell-front-squat frame 1 is good and saved (crossed-arm front rack); frame 2 got 503 UNAVAILABLE (no capacity, no reset time; not a quota 429). Next: barbell-front-squat frame 2 by editing frame 1 (parallel-depth squat, feet fixed, arms and bar unchanged, just lower), then barbell-hip-thrust. For barbell-overhead-press, `barbell-overhead-press_base.png` already has the right start pose and grip: edit it into frame 1 by making the quads grayscale and the deltoids and triceps red. Note: new figures can come out 864x1152 (not square); build.py squashes to square for thumbnails.
+Status: 18 / 119 pairs done. Run 2026-12-22 (afternoon): barbell-front-squat, barbell-hip-thrust, barbell-overhead-press, barbell-push-press done (9 image calls, 8 succeeded). The 9th, barbell-reverse-curl frame 1, got 503 UNAVAILABLE (no capacity; not a quota 429). Next: barbell-reverse-curl frame 1 by editing barbell-curl_1.png (overhand grip, backs of the hands to the viewer, red forearm extensors/brachioradialis plus brachialis/biceps), then frame 2, then barbell-romanian-deadlift.
+
+Tips: (1) For a new pose, pass the live frame (left/right half of public/anatomy/<slug>-atlas.webp, saved as PNG outside the repo) as the pose reference and a finished PNG here as the style reference; text-only pose edits often leave the pose unchanged. (2) Run `python3 tools/clean.py <png>` on every new image: it turns the off-white speckled background pure white (needs pillow, numpy, scipy). (3) Standing barbell figures share one body and stance, so parts can be composited locally instead of spending a call. (4) For overhead moves, add white space above frame 1 before editing. (5) Some older figures are 864x1152 (not square); build.py squashes to square for thumbnails.
 
 | exercise | status |
 |---|---|
@@ -21,7 +23,7 @@ Status: 18 / 119 pairs done. Run 2026-12-22 (latest): barbell-back-squat, barbel
 | barbell-hip-thrust | done |
 | barbell-overhead-press | done |
 | barbell-push-press | done (frame 1 body drop corrected locally; frame 2 composited) |
-| barbell-reverse-curl | todo |
+| barbell-reverse-curl | todo (frame 1 hit 503, nothing saved) |
 | barbell-romanian-deadlift | todo |
 | barbell-upright-row | todo |
 | bench-dip | todo |
