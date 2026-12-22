@@ -94,5 +94,11 @@
   "live": "barbell-hip-thrust",
   "name": "Barbell hip thrust",
   "notes": "Pair OK. Frame 1 redrawn from the live pose; frame 2 by edit: hips and bar driven up, thighs level. Bench and both feet overlay exactly. Minor: the head stays upright, so the torso is slightly inclined rather than fully horizontal at the top."
+ },
+ {
+  "slug": "barbell-overhead-press",
+  "live": "barbell-overhead-press",
+  "name": "Barbell overhead press",
+  "notes": "Pair OK. Frame 2 by edit: arms locked out overhead; head, torso, shorts, legs and feet overlay exactly. Minor: the bar tilts slightly more in frame 2."
  }
 ]
