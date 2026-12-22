@@ -76,5 +76,11 @@
   "live": "barbell-calf-raise",
   "name": "Barbell calf raise",
   "notes": "Pair OK. Heels lift, body and bar rise together, block unchanged. The model did not raise the body, so frame 2 was corrected locally: everything above the calves shifted up 26px and the shins stretched to match frame 1 length. Caveat: frame 1 starts with heels flat on the block, not hanging off the edge; red covers the gastrocnemius only."
+ },
+ {
+  "slug": "barbell-curl",
+  "live": "barbell-curl",
+  "name": "Barbell curl",
+  "notes": "Pair OK. Frame 2 by edit: bar curled to the upper chest, elbows stay at the sides; head, torso, shorts, legs and feet unchanged. Minor: the bar tilts slightly differently between frames."
  }
 ]
