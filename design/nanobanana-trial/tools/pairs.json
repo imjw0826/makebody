@@ -100,5 +100,11 @@
   "live": "barbell-overhead-press",
   "name": "Barbell overhead press",
   "notes": "Pair OK. Frame 2 by edit: arms locked out overhead; head, torso, shorts, legs and feet overlay exactly. Minor: the bar tilts slightly more in frame 2."
+ },
+ {
+  "slug": "barbell-push-press",
+  "live": "barbell-push-press",
+  "name": "Barbell push press",
+  "notes": "Pair OK. Frame 2 (lockout) is a local composite of the overhead press top and the front squat's red quads (same figure and stance). Frame 1 (dip) by edit; the model bent the knees but left the torso at standing height, so the body was lowered 40px locally. Feet overlay exactly."
  }
 ]
