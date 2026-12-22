@@ -64,5 +64,11 @@
   "live": "barbell-bench-press",
   "name": "Barbell bench press",
   "notes": "Pair OK. Frame 2 by edit: bar lowered to the chest, elbows bent; uprights, hooks, bench, head, torso, legs and shorts unchanged. Minor: an ear is visible, and the triceps red is only partial."
+ },
+ {
+  "slug": "barbell-bent-over-row",
+  "live": "barbell-bent-over-row",
+  "name": "Barbell bent-over row",
+  "notes": "Pair OK. Frame 2 by edit: bar rowed to the lower abdomen, elbows bent behind the torso; head, torso, legs, feet and shorts unchanged. Minor: red covers most of the deltoid, not only the rear head, and the plates shift slightly left as the bar rises."
  }
 ]
