@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
   ChartNoAxesColumn,
+  Cloud,
   Dumbbell,
   History,
   ListChecks,
@@ -22,6 +23,7 @@ import WorkoutHistory from "./components/WorkoutHistory";
 import { validRecords } from "./components/WorkoutForm";
 import type { WorkoutRecord } from "./components/WorkoutForm";
 import { useStoredState } from "./hooks/useStoredState";
+import { SyncDialog, useCloudSync } from "./features/sync";
 const exercises = [...baseExercises, ...extraExercises];
 type View = "library" | "routines" | "insights" | "history";
 const sections = [
@@ -42,6 +44,8 @@ export default function App() {
   const [onlyFavorites, setOnlyFavorites] = useState(false);
   const [selectedId, setSelectedId] = useState<string>();
   const dialog = useRef<HTMLDialogElement>(null);
+  const syncDialog = useRef<HTMLDialogElement>(null);
+  const cloud = useCloudSync();
   const [dark, setDark] = useStoredState(
     "form:dark:v1",
     window.matchMedia("(prefers-color-scheme: dark)").matches,
@@ -176,13 +180,30 @@ export default function App() {
               </button>
             ))}
           </nav>
-          <button
-            className="icon-button theme-toggle"
-            aria-label={dark ? "라이트 모드" : "다크 모드"}
-            onClick={() => setDark(!dark)}
-          >
-            {dark ? <Sun size={18} /> : <Moon size={18} />}
-          </button>
+          <div className="header-actions">
+            {cloud.configured && (
+              <button
+                className="icon-button theme-toggle sync-toggle"
+                aria-label={
+                  cloud.email ? "기기 간 동기화: 로그인됨" : "기기 간 동기화"
+                }
+                aria-haspopup="dialog"
+                data-state={
+                  cloud.status === "error" ? "error" : cloud.email ? "on" : "off"
+                }
+                onClick={() => syncDialog.current?.showModal()}
+              >
+                <Cloud size={18} />
+              </button>
+            )}
+            <button
+              className="icon-button theme-toggle"
+              aria-label={dark ? "라이트 모드" : "다크 모드"}
+              onClick={() => setDark(!dark)}
+            >
+              {dark ? <Sun size={18} /> : <Moon size={18} />}
+            </button>
+          </div>
         </div>
       </header>
       <main id="main-content">
@@ -284,6 +305,9 @@ export default function App() {
           />
         )}
       </main>
+      {cloud.configured && (
+        <SyncDialog ref={syncDialog} sync={cloud} onClose={() => {}} />
+      )}
     </>
   );
 }

@@ -1,3 +1,4 @@
+import { markLocalChange } from '../sync/events';
 type Listener = () => void;
 
 export interface PersistentStore<T> {
@@ -64,6 +65,7 @@ export function createPersistentStore<T>(
         if (encoded === undefined) localStorage.removeItem(key);
         else localStorage.setItem(key, JSON.stringify(encoded));
         failed = false;
+        markLocalChange(key);
       } catch {
         failed = true;
       }
